@@ -84,13 +84,13 @@
     "tides",
     "hummingbirds",
     "bread",
-    "julius-caesar"
+    "julius-caesar",
+    "muscles",
+    "giant-sequoias",
+    "uranus"
   ],
   "slots": {
     "en": {
-      "2026-11-22 17:00": "cleopatra",
-      "2026-11-22 21:30": "blood",
-      "2026-11-22 02:00": "mercury",
       "2026-11-23 17:00": "paris",
       "2026-11-23 21:30": "water",
       "2026-11-23 02:00": "the-wheel",
@@ -111,34 +111,13 @@
       "2026-11-28 02:00": "tides",
       "2026-11-29 17:00": "hummingbirds",
       "2026-11-29 21:30": "bread",
-      "2026-11-29 02:00": "julius-caesar"
+      "2026-11-29 02:00": "julius-caesar",
+      "2026-11-30 17:00": "muscles",
+      "2026-11-30 21:30": "giant-sequoias",
+      "2026-11-30 02:00": "uranus"
     }
   },
   "posts": [
-    {
-      "id": "6affb892fb1dba614148ef29",
-      "lang": "en",
-      "topic": "bamboo",
-      "title": "bamboo",
-      "when": "2026-11-20T16:28:00",
-      "checked": true
-    },
-    {
-      "id": "6affb9dc501a552456d97c84",
-      "lang": "en",
-      "topic": "the-english-language",
-      "title": "the English language",
-      "when": "2026-11-20T21:51:00",
-      "checked": true
-    },
-    {
-      "id": "6affbb2dfb1dba614148f6fd",
-      "lang": "en",
-      "topic": "giraffes",
-      "title": "giraffes",
-      "when": "2026-11-21T02:29:00",
-      "checked": true
-    },
     {
       "id": "6b01095275c5e609b64a1130",
       "lang": "en",
@@ -336,21 +315,45 @@
       "lang": "en",
       "topic": "hummingbirds",
       "title": "hummingbirds",
-      "when": "2026-11-29T17:19:00"
+      "when": "2026-11-29T17:19:00",
+      "checked": true
     },
     {
       "id": "6b0b97777f83c90fae5ec385",
       "lang": "en",
       "topic": "bread",
       "title": "bread",
-      "when": "2026-11-29T22:02:00"
+      "when": "2026-11-29T22:02:00",
+      "checked": true
     },
     {
       "id": "6b0b98dd3982a88923f26c1b",
       "lang": "en",
       "topic": "julius-caesar",
       "title": "Julius Caesar",
-      "when": "2026-11-30T02:00:00"
+      "when": "2026-11-30T02:00:00",
+      "checked": true
+    },
+    {
+      "id": "6b0d5f7ffdcb8cdb745c7aaf",
+      "lang": "en",
+      "topic": "muscles",
+      "title": "muscles",
+      "when": "2026-11-30T16:38:00"
+    },
+    {
+      "id": "6b0d60a7a14846081b41f908",
+      "lang": "en",
+      "topic": "giant-sequoias",
+      "title": "giant sequoias",
+      "when": "2026-11-30T20:58:00"
+    },
+    {
+      "id": "6b0d61c4d311652ee562b8d0",
+      "lang": "en",
+      "topic": "uranus",
+      "title": "Uranus",
+      "when": "2026-12-01T02:24:00"
     }
   ]
 }
