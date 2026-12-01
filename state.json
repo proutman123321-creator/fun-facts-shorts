@@ -87,13 +87,13 @@
     "julius-caesar",
     "muscles",
     "giant-sequoias",
-    "uranus"
+    "uranus",
+    "sea-otters",
+    "the-statue-of-liberty",
+    "fire"
   ],
   "slots": {
     "en": {
-      "2026-11-23 17:00": "paris",
-      "2026-11-23 21:30": "water",
-      "2026-11-23 02:00": "the-wheel",
       "2026-11-24 17:00": "the-great-barrier-reef",
       "2026-11-24 21:30": "tea",
       "2026-11-24 02:00": "trees",
@@ -114,34 +114,13 @@
       "2026-11-29 02:00": "julius-caesar",
       "2026-11-30 17:00": "muscles",
       "2026-11-30 21:30": "giant-sequoias",
-      "2026-11-30 02:00": "uranus"
+      "2026-11-30 02:00": "uranus",
+      "2026-12-01 17:00": "sea-otters",
+      "2026-12-01 21:30": "the-statue-of-liberty",
+      "2026-12-01 02:00": "fire"
     }
   },
   "posts": [
-    {
-      "id": "6b01095275c5e609b64a1130",
-      "lang": "en",
-      "topic": "the-northern-lights",
-      "title": "the Northern Lights",
-      "when": "2026-11-21T16:35:00",
-      "checked": true
-    },
-    {
-      "id": "6b010ac68d95d16526183b84",
-      "lang": "en",
-      "topic": "laughter",
-      "title": "laughter",
-      "when": "2026-11-21T20:59:00",
-      "checked": true
-    },
-    {
-      "id": "6b010c9cccb96af41cc2f53e",
-      "lang": "en",
-      "topic": "wombats",
-      "title": "wombats",
-      "when": "2026-11-22T02:31:00",
-      "checked": true
-    },
     {
       "id": "6b025b35f12a06a8b9c5c24f",
       "lang": "en",
@@ -347,14 +326,37 @@
       "lang": "en",
       "topic": "giant-sequoias",
       "title": "giant sequoias",
-      "when": "2026-11-30T20:58:00"
+      "when": "2026-11-30T20:58:00",
+      "checked": true
     },
     {
       "id": "6b0d61c4d311652ee562b8d0",
       "lang": "en",
       "topic": "uranus",
       "title": "Uranus",
-      "when": "2026-12-01T02:24:00"
+      "when": "2026-12-01T02:24:00",
+      "checked": true
+    },
+    {
+      "id": "6b0f1ccdeb0553b28a30cbda",
+      "lang": "en",
+      "topic": "sea-otters",
+      "title": "sea otters",
+      "when": "2026-12-01T20:34:00"
+    },
+    {
+      "id": "6b0f1e577cc5008a32e45b0d",
+      "lang": "en",
+      "topic": "the-statue-of-liberty",
+      "title": "the Statue of Liberty",
+      "when": "2026-12-01T22:45:00"
+    },
+    {
+      "id": "6b0f2007fb9d49280eb4d2e4",
+      "lang": "en",
+      "topic": "fire",
+      "title": "fire",
+      "when": "2026-12-02T02:19:00"
     }
   ]
 }
