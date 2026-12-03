@@ -93,16 +93,13 @@
     "fire",
     "ancient-greece",
     "crows",
-    "the-longest-rivers"
+    "the-longest-rivers",
+    "slang",
+    "the-light-bulb",
+    "ocean-waves"
   ],
   "slots": {
     "en": {
-      "2026-11-24 17:00": "the-great-barrier-reef",
-      "2026-11-24 21:30": "tea",
-      "2026-11-24 02:00": "trees",
-      "2026-11-25 17:00": "sloths",
-      "2026-11-25 21:30": "the-tallest-buildings",
-      "2026-11-25 02:00": "the-alphabet",
       "2026-11-26 17:00": "gladiators",
       "2026-11-26 21:30": "koalas",
       "2026-11-26 02:00": "the-skeleton",
@@ -123,34 +120,13 @@
       "2026-12-01 02:00": "fire",
       "2026-12-02 17:00": "ancient-greece",
       "2026-12-02 21:30": "crows",
-      "2026-12-02 02:00": "the-longest-rivers"
+      "2026-12-02 02:00": "the-longest-rivers",
+      "2026-12-03 17:00": "slang",
+      "2026-12-03 21:30": "the-light-bulb",
+      "2026-12-03 02:00": "ocean-waves"
     }
   },
   "posts": [
-    {
-      "id": "6b03adf86dae400ff16af0d4",
-      "lang": "en",
-      "topic": "paris",
-      "title": "Paris",
-      "when": "2026-11-23T16:54:00",
-      "checked": true
-    },
-    {
-      "id": "6b03af1be80ef5008d3f4817",
-      "lang": "en",
-      "topic": "water",
-      "title": "water",
-      "when": "2026-11-23T21:36:00",
-      "checked": true
-    },
-    {
-      "id": "6b03b05bd956fb9941c2fd74",
-      "lang": "en",
-      "topic": "the-wheel",
-      "title": "the wheel",
-      "when": "2026-11-24T02:25:00",
-      "checked": true
-    },
     {
       "id": "6b0505165c02de39dfd9e67d",
       "lang": "en",
@@ -340,21 +316,24 @@
       "lang": "en",
       "topic": "fire",
       "title": "fire",
-      "when": "2026-12-02T02:19:00"
+      "when": "2026-12-02T02:19:00",
+      "checked": true
     },
     {
       "id": "6b0f5592c5dbf8b2f751c04e",
       "lang": "en",
       "topic": "ancient-greece",
       "title": "ancient Greece",
-      "when": "2026-12-02T16:52:00"
+      "when": "2026-12-02T16:52:00",
+      "checked": true
     },
     {
       "id": "6b0f572aab47254a762de6cb",
       "lang": "en",
       "topic": "crows",
       "title": "crows",
-      "when": "2026-12-02T21:35:00"
+      "when": "2026-12-02T21:35:00",
+      "checked": true
     },
     {
       "id": "6b0f58be2d6dd60d24c54977",
@@ -362,6 +341,27 @@
       "topic": "the-longest-rivers",
       "title": "the longest rivers",
       "when": "2026-12-03T02:01:00"
+    },
+    {
+      "id": "6b10b7744ad5ff8842f5cd9b",
+      "lang": "en",
+      "topic": "slang",
+      "title": "slang",
+      "when": "2026-12-03T16:35:00"
+    },
+    {
+      "id": "6b10b890803e5299f51af7fb",
+      "lang": "en",
+      "topic": "the-light-bulb",
+      "title": "the light bulb",
+      "when": "2026-12-03T21:31:00"
+    },
+    {
+      "id": "6b10b9bc27e981a24c3f21d3",
+      "lang": "en",
+      "topic": "ocean-waves",
+      "title": "ocean waves",
+      "when": "2026-12-04T01:47:00"
     }
   ]
 }
