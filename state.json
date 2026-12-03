@@ -340,7 +340,8 @@
       "lang": "en",
       "topic": "the-longest-rivers",
       "title": "the longest rivers",
-      "when": "2026-12-03T02:01:00"
+      "when": "2026-12-03T02:01:00",
+      "checked": true
     },
     {
       "id": "6b10b7744ad5ff8842f5cd9b",
