@@ -99,13 +99,13 @@
     "ocean-waves",
     "skin",
     "neptune",
-    "honey"
+    "honey",
+    "whales",
+    "the-olympic-games",
+    "london"
   ],
   "slots": {
     "en": {
-      "2026-11-27 17:00": "venus",
-      "2026-11-27 21:30": "yawning",
-      "2026-11-27 02:00": "new-york",
       "2026-11-28 17:00": "ice",
       "2026-11-28 21:30": "the-printing-press",
       "2026-11-28 02:00": "tides",
@@ -126,34 +126,13 @@
       "2026-12-03 02:00": "ocean-waves",
       "2026-12-04 17:00": "skin",
       "2026-12-04 21:30": "neptune",
-      "2026-12-04 02:00": "honey"
+      "2026-12-04 02:00": "honey",
+      "2026-12-05 17:00": "whales",
+      "2026-12-05 21:30": "the-olympic-games",
+      "2026-12-05 02:00": "london"
     }
   },
   "posts": [
-    {
-      "id": "6b0650f2ee1db497a8fd5760",
-      "lang": "en",
-      "topic": "sloths",
-      "title": "sloths",
-      "when": "2026-11-25T16:47:00",
-      "checked": true
-    },
-    {
-      "id": "6b065237261670ca24c35996",
-      "lang": "en",
-      "topic": "the-tallest-buildings",
-      "title": "the tallest buildings",
-      "when": "2026-11-25T21:06:00",
-      "checked": true
-    },
-    {
-      "id": "6b065370388ddccc8ed8bca7",
-      "lang": "en",
-      "topic": "the-alphabet",
-      "title": "the alphabet",
-      "when": "2026-11-26T01:53:00",
-      "checked": true
-    },
     {
       "id": "6b07a269cf9b9314ade33bd9",
       "lang": "en",
@@ -351,21 +330,45 @@
       "lang": "en",
       "topic": "skin",
       "title": "skin",
-      "when": "2026-12-04T16:52:00"
+      "when": "2026-12-04T16:52:00",
+      "checked": true
     },
     {
       "id": "6b1230a25bad5ea9ce4fed5e",
       "lang": "en",
       "topic": "neptune",
       "title": "Neptune",
-      "when": "2026-12-04T21:04:00"
+      "when": "2026-12-04T21:04:00",
+      "checked": true
     },
     {
       "id": "6b1231ca156583f3662fe7b1",
       "lang": "en",
       "topic": "honey",
       "title": "honey",
-      "when": "2026-12-05T02:10:00"
+      "when": "2026-12-05T02:10:00",
+      "checked": true
+    },
+    {
+      "id": "6b13eaf2c89754f5e4e4acdd",
+      "lang": "en",
+      "topic": "whales",
+      "title": "whales",
+      "when": "2026-12-05T17:27:00"
+    },
+    {
+      "id": "6b13ec404593584fb6e26c95",
+      "lang": "en",
+      "topic": "the-olympic-games",
+      "title": "the Olympic Games",
+      "when": "2026-12-05T21:26:00"
+    },
+    {
+      "id": "6b13ed695c71d12ce6a88165",
+      "lang": "en",
+      "topic": "london",
+      "title": "London",
+      "when": "2026-12-06T01:32:00"
     }
   ]
 }
