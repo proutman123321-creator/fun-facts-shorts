@@ -102,13 +102,13 @@
     "honey",
     "whales",
     "the-olympic-games",
-    "london"
+    "london",
+    "electricity",
+    "cactuses",
+    "horses"
   ],
   "slots": {
     "en": {
-      "2026-11-28 17:00": "ice",
-      "2026-11-28 21:30": "the-printing-press",
-      "2026-11-28 02:00": "tides",
       "2026-11-29 17:00": "hummingbirds",
       "2026-11-29 21:30": "bread",
       "2026-11-29 02:00": "julius-caesar",
@@ -129,34 +129,13 @@
       "2026-12-04 02:00": "honey",
       "2026-12-05 17:00": "whales",
       "2026-12-05 21:30": "the-olympic-games",
-      "2026-12-05 02:00": "london"
+      "2026-12-05 02:00": "london",
+      "2026-12-06 17:00": "electricity",
+      "2026-12-06 21:30": "cactuses",
+      "2026-12-06 02:00": "horses"
     }
   },
   "posts": [
-    {
-      "id": "6b07a269cf9b9314ade33bd9",
-      "lang": "en",
-      "topic": "gladiators",
-      "title": "gladiators",
-      "when": "2026-11-26T16:47:00",
-      "checked": true
-    },
-    {
-      "id": "6b07a3ddf8ea51d01817def1",
-      "lang": "en",
-      "topic": "koalas",
-      "title": "koalas",
-      "when": "2026-11-26T21:01:00",
-      "checked": true
-    },
-    {
-      "id": "6b07a52e8b26cdc47f66796d",
-      "lang": "en",
-      "topic": "the-skeleton",
-      "title": "the skeleton",
-      "when": "2026-11-27T02:06:00",
-      "checked": true
-    },
     {
       "id": "6b08f39533a793b20449f1c1",
       "lang": "en",
@@ -354,21 +333,45 @@
       "lang": "en",
       "topic": "whales",
       "title": "whales",
-      "when": "2026-12-05T17:27:00"
+      "when": "2026-12-05T17:27:00",
+      "checked": true
     },
     {
       "id": "6b13ec404593584fb6e26c95",
       "lang": "en",
       "topic": "the-olympic-games",
       "title": "the Olympic Games",
-      "when": "2026-12-05T21:26:00"
+      "when": "2026-12-05T21:26:00",
+      "checked": true
     },
     {
       "id": "6b13ed695c71d12ce6a88165",
       "lang": "en",
       "topic": "london",
       "title": "London",
-      "when": "2026-12-06T01:32:00"
+      "when": "2026-12-06T01:32:00",
+      "checked": true
+    },
+    {
+      "id": "6b1537904b47dddc01273357",
+      "lang": "en",
+      "topic": "electricity",
+      "title": "electricity",
+      "when": "2026-12-06T17:21:00"
+    },
+    {
+      "id": "6b1538c2c9d5e160e54df3e9",
+      "lang": "en",
+      "topic": "cactuses",
+      "title": "cactuses",
+      "when": "2026-12-06T21:11:00"
+    },
+    {
+      "id": "6b1539e53552848599ef1759",
+      "lang": "en",
+      "topic": "horses",
+      "title": "horses",
+      "when": "2026-12-07T02:35:00"
     }
   ]
 }
