@@ -108,13 +108,13 @@
     "horses",
     "hair",
     "pluto",
-    "the-telephone"
+    "the-telephone",
+    "medieval-knights",
+    "anglerfish",
+    "memory"
   ],
   "slots": {
     "en": {
-      "2026-11-30 17:00": "muscles",
-      "2026-11-30 21:30": "giant-sequoias",
-      "2026-11-30 02:00": "uranus",
       "2026-12-01 17:00": "sea-otters",
       "2026-12-01 21:30": "the-statue-of-liberty",
       "2026-12-01 02:00": "fire",
@@ -135,34 +135,13 @@
       "2026-12-06 02:00": "horses",
       "2026-12-07 17:00": "hair",
       "2026-12-07 21:30": "pluto",
-      "2026-12-07 02:00": "the-telephone"
+      "2026-12-07 02:00": "the-telephone",
+      "2026-12-08 17:00": "medieval-knights",
+      "2026-12-08 21:30": "anglerfish",
+      "2026-12-08 02:00": "memory"
     }
   },
   "posts": [
-    {
-      "id": "6b0a4499a02652264ee48f8a",
-      "lang": "en",
-      "topic": "ice",
-      "title": "ice",
-      "when": "2026-11-28T17:20:00",
-      "checked": true
-    },
-    {
-      "id": "6b0a45b6a02652264ee492b4",
-      "lang": "en",
-      "topic": "the-printing-press",
-      "title": "the printing press",
-      "when": "2026-11-28T21:46:00",
-      "checked": true
-    },
-    {
-      "id": "6b0a46b9e4d5ce9eeb03bf9a",
-      "lang": "en",
-      "topic": "tides",
-      "title": "tides",
-      "when": "2026-11-29T02:24:00",
-      "checked": true
-    },
     {
       "id": "6b0b96186f6a1d6ae5c0115d",
       "lang": "en",
@@ -360,21 +339,45 @@
       "lang": "en",
       "topic": "hair",
       "title": "hair",
-      "when": "2026-12-07T17:16:00"
+      "when": "2026-12-07T17:16:00",
+      "checked": true
     },
     {
       "id": "6b169b95923176efe263066d",
       "lang": "en",
       "topic": "pluto",
       "title": "Pluto",
-      "when": "2026-12-07T21:49:00"
+      "when": "2026-12-07T21:49:00",
+      "checked": true
     },
     {
       "id": "6b169d0a6b7064e0943e2214",
       "lang": "en",
       "topic": "the-telephone",
       "title": "the telephone",
-      "when": "2026-12-08T02:20:00"
+      "when": "2026-12-08T02:20:00",
+      "checked": true
+    },
+    {
+      "id": "6b18030f362b5c731f28fd49",
+      "lang": "en",
+      "topic": "medieval-knights",
+      "title": "medieval knights",
+      "when": "2026-12-08T17:02:00"
+    },
+    {
+      "id": "6b18046e2459510c628929eb",
+      "lang": "en",
+      "topic": "anglerfish",
+      "title": "anglerfish",
+      "when": "2026-12-08T21:36:00"
+    },
+    {
+      "id": "6b1805e1ceaf986d2e3fb330",
+      "lang": "en",
+      "topic": "memory",
+      "title": "memory",
+      "when": "2026-12-09T02:35:00"
     }
   ]
 }
