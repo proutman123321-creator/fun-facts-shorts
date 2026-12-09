@@ -366,7 +366,8 @@
       "lang": "en",
       "topic": "cows",
       "title": "cows",
-      "when": "2026-12-09T16:26:00"
+      "when": "2026-12-09T16:26:00",
+      "checked": true
     },
     {
       "id": "6b196bd7a42ed980c77af573",
