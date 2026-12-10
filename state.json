@@ -369,7 +369,8 @@
       "lang": "en",
       "topic": "magnets",
       "title": "magnets",
-      "when": "2026-12-10T18:19:00"
+      "when": "2026-12-10T18:19:00",
+      "checked": true
     },
     {
       "id": "6b1ada468959c2a80efcfd43",
