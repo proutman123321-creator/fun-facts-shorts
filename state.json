@@ -114,13 +114,13 @@
     "memory",
     "cows",
     "apples",
-    "big-ben"
+    "big-ben",
+    "magnets",
+    "fingernails",
+    "the-biggest-animals"
   ],
   "slots": {
     "en": {
-      "2026-12-02 17:00": "ancient-greece",
-      "2026-12-02 21:30": "crows",
-      "2026-12-02 02:00": "the-longest-rivers",
       "2026-12-03 17:00": "slang",
       "2026-12-03 21:30": "the-light-bulb",
       "2026-12-03 02:00": "ocean-waves",
@@ -141,34 +141,13 @@
       "2026-12-08 02:00": "memory",
       "2026-12-09 17:00": "cows",
       "2026-12-09 21:30": "apples",
-      "2026-12-09 02:00": "big-ben"
+      "2026-12-09 02:00": "big-ben",
+      "2026-12-10 17:00": "magnets",
+      "2026-12-10 21:30": "fingernails",
+      "2026-12-10 02:00": "the-biggest-animals"
     }
   },
   "posts": [
-    {
-      "id": "6b0d5f7ffdcb8cdb745c7aaf",
-      "lang": "en",
-      "topic": "muscles",
-      "title": "muscles",
-      "when": "2026-11-30T16:38:00",
-      "checked": true
-    },
-    {
-      "id": "6b0d60a7a14846081b41f908",
-      "lang": "en",
-      "topic": "giant-sequoias",
-      "title": "giant sequoias",
-      "when": "2026-11-30T20:58:00",
-      "checked": true
-    },
-    {
-      "id": "6b0d61c4d311652ee562b8d0",
-      "lang": "en",
-      "topic": "uranus",
-      "title": "Uranus",
-      "when": "2026-12-01T02:24:00",
-      "checked": true
-    },
     {
       "id": "6b0f1ccdeb0553b28a30cbda",
       "lang": "en",
@@ -374,14 +353,37 @@
       "lang": "en",
       "topic": "apples",
       "title": "apples",
-      "when": "2026-12-09T21:20:00"
+      "when": "2026-12-09T21:20:00",
+      "checked": true
     },
     {
       "id": "6b196d244cb93dd75f61404f",
       "lang": "en",
       "topic": "big-ben",
       "title": "Big Ben",
-      "when": "2026-12-10T02:13:00"
+      "when": "2026-12-10T02:13:00",
+      "checked": true
+    },
+    {
+      "id": "6b1ad9367e106e83345b9f69",
+      "lang": "en",
+      "topic": "magnets",
+      "title": "magnets",
+      "when": "2026-12-10T18:19:00"
+    },
+    {
+      "id": "6b1ada468959c2a80efcfd43",
+      "lang": "en",
+      "topic": "fingernails",
+      "title": "fingernails",
+      "when": "2026-12-10T21:06:00"
+    },
+    {
+      "id": "6b1adb755f48c7acb42a29d9",
+      "lang": "en",
+      "topic": "the-biggest-animals",
+      "title": "the biggest animals",
+      "when": "2026-12-11T01:32:00"
     }
   ]
 }
