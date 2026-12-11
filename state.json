@@ -117,13 +117,13 @@
     "big-ben",
     "magnets",
     "fingernails",
-    "the-biggest-animals"
+    "the-biggest-animals",
+    "the-word-ok",
+    "neutron-stars",
+    "pigs"
   ],
   "slots": {
     "en": {
-      "2026-12-03 17:00": "slang",
-      "2026-12-03 21:30": "the-light-bulb",
-      "2026-12-03 02:00": "ocean-waves",
       "2026-12-04 17:00": "skin",
       "2026-12-04 21:30": "neptune",
       "2026-12-04 02:00": "honey",
@@ -144,34 +144,13 @@
       "2026-12-09 02:00": "big-ben",
       "2026-12-10 17:00": "magnets",
       "2026-12-10 21:30": "fingernails",
-      "2026-12-10 02:00": "the-biggest-animals"
+      "2026-12-10 02:00": "the-biggest-animals",
+      "2026-12-11 17:00": "the-word-ok",
+      "2026-12-11 21:30": "neutron-stars",
+      "2026-12-11 02:00": "pigs"
     }
   },
   "posts": [
-    {
-      "id": "6b0f1ccdeb0553b28a30cbda",
-      "lang": "en",
-      "topic": "sea-otters",
-      "title": "sea otters",
-      "when": "2026-12-01T20:34:00",
-      "checked": true
-    },
-    {
-      "id": "6b0f1e577cc5008a32e45b0d",
-      "lang": "en",
-      "topic": "the-statue-of-liberty",
-      "title": "the Statue of Liberty",
-      "when": "2026-12-01T22:45:00",
-      "checked": true
-    },
-    {
-      "id": "6b0f2007fb9d49280eb4d2e4",
-      "lang": "en",
-      "topic": "fire",
-      "title": "fire",
-      "when": "2026-12-02T02:19:00",
-      "checked": true
-    },
     {
       "id": "6b0f5592c5dbf8b2f751c04e",
       "lang": "en",
@@ -377,14 +356,37 @@
       "lang": "en",
       "topic": "fingernails",
       "title": "fingernails",
-      "when": "2026-12-10T21:06:00"
+      "when": "2026-12-10T21:06:00",
+      "checked": true
     },
     {
       "id": "6b1adb755f48c7acb42a29d9",
       "lang": "en",
       "topic": "the-biggest-animals",
       "title": "the biggest animals",
-      "when": "2026-12-11T01:32:00"
+      "when": "2026-12-11T01:32:00",
+      "checked": true
+    },
+    {
+      "id": "6b1c3ddd59494a9dcee39b97",
+      "lang": "en",
+      "topic": "the-word-ok",
+      "title": "the word OK",
+      "when": "2026-12-11T19:35:00"
+    },
+    {
+      "id": "6b1c3ffbac2fbf4ef3dcd7cb",
+      "lang": "en",
+      "topic": "neutron-stars",
+      "title": "neutron stars",
+      "when": "2026-12-11T21:43:00"
+    },
+    {
+      "id": "6b1c41d153505519e1c46fe4",
+      "lang": "en",
+      "topic": "pigs",
+      "title": "pigs",
+      "when": "2026-12-12T02:25:00"
     }
   ]
 }
