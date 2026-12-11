@@ -372,14 +372,16 @@
       "lang": "en",
       "topic": "the-word-ok",
       "title": "the word OK",
-      "when": "2026-12-11T19:35:00"
+      "when": "2026-12-11T19:35:00",
+      "checked": true
     },
     {
       "id": "6b1c3ffbac2fbf4ef3dcd7cb",
       "lang": "en",
       "topic": "neutron-stars",
       "title": "neutron stars",
-      "when": "2026-12-11T21:43:00"
+      "when": "2026-12-11T21:43:00",
+      "checked": true
     },
     {
       "id": "6b1c41d153505519e1c46fe4",
