@@ -375,7 +375,8 @@
       "lang": "en",
       "topic": "castles",
       "title": "castles",
-      "when": "2026-12-12T18:12:00"
+      "when": "2026-12-12T18:12:00",
+      "checked": true
     },
     {
       "id": "6b1d7d9ab468b847b64c6cab",
