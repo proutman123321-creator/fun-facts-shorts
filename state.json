@@ -378,7 +378,8 @@
       "lang": "en",
       "topic": "giant-squid",
       "title": "giant squid",
-      "when": "2026-12-13T17:21:00"
+      "when": "2026-12-13T17:21:00",
+      "checked": true
     },
     {
       "id": "6b1ec243a69f6f4f1226a5de",
