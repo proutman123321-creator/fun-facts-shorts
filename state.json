@@ -123,13 +123,13 @@
     "pigs",
     "castles",
     "roses",
-    "the-internet"
+    "the-internet",
+    "giant-squid",
+    "chickens",
+    "tokyo"
   ],
   "slots": {
     "en": {
-      "2026-12-05 17:00": "whales",
-      "2026-12-05 21:30": "the-olympic-games",
-      "2026-12-05 02:00": "london",
       "2026-12-06 17:00": "electricity",
       "2026-12-06 21:30": "cactuses",
       "2026-12-06 02:00": "horses",
@@ -150,34 +150,13 @@
       "2026-12-11 02:00": "pigs",
       "2026-12-12 17:00": "castles",
       "2026-12-12 21:30": "roses",
-      "2026-12-12 02:00": "the-internet"
+      "2026-12-12 02:00": "the-internet",
+      "2026-12-13 17:00": "giant-squid",
+      "2026-12-13 21:30": "chickens",
+      "2026-12-13 02:00": "tokyo"
     }
   },
   "posts": [
-    {
-      "id": "6b10b7744ad5ff8842f5cd9b",
-      "lang": "en",
-      "topic": "slang",
-      "title": "slang",
-      "when": "2026-12-03T16:35:00",
-      "checked": true
-    },
-    {
-      "id": "6b10b890803e5299f51af7fb",
-      "lang": "en",
-      "topic": "the-light-bulb",
-      "title": "the light bulb",
-      "when": "2026-12-03T21:31:00",
-      "checked": true
-    },
-    {
-      "id": "6b10b9bc27e981a24c3f21d3",
-      "lang": "en",
-      "topic": "ocean-waves",
-      "title": "ocean waves",
-      "when": "2026-12-04T01:47:00",
-      "checked": true
-    },
     {
       "id": "6b122f7f118d65169a525a69",
       "lang": "en",
@@ -383,14 +362,37 @@
       "lang": "en",
       "topic": "roses",
       "title": "roses",
-      "when": "2026-12-12T21:12:00"
+      "when": "2026-12-12T21:12:00",
+      "checked": true
     },
     {
       "id": "6b1d7ea54be2f3d45a5a8f13",
       "lang": "en",
       "topic": "the-internet",
       "title": "the internet",
-      "when": "2026-12-13T02:20:00"
+      "when": "2026-12-13T02:20:00",
+      "checked": true
+    },
+    {
+      "id": "6b1ec11502fad7cb67a9904f",
+      "lang": "en",
+      "topic": "giant-squid",
+      "title": "giant squid",
+      "when": "2026-12-13T17:21:00"
+    },
+    {
+      "id": "6b1ec243a69f6f4f1226a5de",
+      "lang": "en",
+      "topic": "chickens",
+      "title": "chickens",
+      "when": "2026-12-13T21:52:00"
+    },
+    {
+      "id": "6b1ec3557f665846d70dbe66",
+      "lang": "en",
+      "topic": "tokyo",
+      "title": "Tokyo",
+      "when": "2026-12-14T01:40:00"
     }
   ]
 }
