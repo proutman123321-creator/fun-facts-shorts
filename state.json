@@ -381,7 +381,8 @@
       "lang": "en",
       "topic": "sound",
       "title": "sound",
-      "when": "2026-12-14T18:34:00"
+      "when": "2026-12-14T18:34:00",
+      "checked": true
     },
     {
       "id": "6b20254d09ef701476bdf727",
