@@ -384,14 +384,16 @@
       "lang": "en",
       "topic": "ninjas",
       "title": "ninjas",
-      "when": "2026-12-15T16:25:00"
+      "when": "2026-12-15T16:25:00",
+      "checked": true
     },
     {
       "id": "6b20a31f3c2dfd0c631f0a12",
       "lang": "en",
       "topic": "galaxies",
       "title": "galaxies",
-      "when": "2026-12-15T21:55:00"
+      "when": "2026-12-15T21:55:00",
+      "checked": true
     },
     {
       "id": "6b20a461a34455d94d1984d6",
