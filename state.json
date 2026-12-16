@@ -132,13 +132,13 @@
     "pineapples",
     "ninjas",
     "galaxies",
-    "ants"
+    "ants",
+    "computers",
+    "pirates",
+    "spiders"
   ],
   "slots": {
     "en": {
-      "2026-12-08 17:00": "medieval-knights",
-      "2026-12-08 21:30": "anglerfish",
-      "2026-12-08 02:00": "memory",
       "2026-12-09 17:00": "cows",
       "2026-12-09 21:30": "apples",
       "2026-12-09 02:00": "big-ben",
@@ -159,34 +159,13 @@
       "2026-12-14 02:00": "pineapples",
       "2026-12-15 17:00": "ninjas",
       "2026-12-15 21:30": "galaxies",
-      "2026-12-15 02:00": "ants"
+      "2026-12-15 02:00": "ants",
+      "2026-12-16 17:00": "computers",
+      "2026-12-16 21:30": "pirates",
+      "2026-12-16 02:00": "spiders"
     }
   },
   "posts": [
-    {
-      "id": "6b1537904b47dddc01273357",
-      "lang": "en",
-      "topic": "electricity",
-      "title": "electricity",
-      "when": "2026-12-06T17:21:00",
-      "checked": true
-    },
-    {
-      "id": "6b1538c2c9d5e160e54df3e9",
-      "lang": "en",
-      "topic": "cactuses",
-      "title": "cactuses",
-      "when": "2026-12-06T21:11:00",
-      "checked": true
-    },
-    {
-      "id": "6b1539e53552848599ef1759",
-      "lang": "en",
-      "topic": "horses",
-      "title": "horses",
-      "when": "2026-12-07T02:35:00",
-      "checked": true
-    },
     {
       "id": "6b1699f1f433b61c3294c100",
       "lang": "en",
@@ -401,6 +380,27 @@
       "topic": "ants",
       "title": "ants",
       "when": "2026-12-16T01:25:00"
+    },
+    {
+      "id": "6b21e0bcb2dd7030df98b756",
+      "lang": "en",
+      "topic": "computers",
+      "title": "computers",
+      "when": "2026-12-16T16:51:00"
+    },
+    {
+      "id": "6b21e276e36f9631b9d0eed9",
+      "lang": "en",
+      "topic": "pirates",
+      "title": "pirates",
+      "when": "2026-12-16T21:03:00"
+    },
+    {
+      "id": "6b21e3ee3a49291579360f3c",
+      "lang": "en",
+      "topic": "spiders",
+      "title": "spiders",
+      "when": "2026-12-17T01:30:00"
     }
   ]
 }
