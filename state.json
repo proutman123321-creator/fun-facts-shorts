@@ -135,13 +135,13 @@
     "ants",
     "computers",
     "pirates",
-    "spiders"
+    "spiders",
+    "ears",
+    "rome",
+    "light"
   ],
   "slots": {
     "en": {
-      "2026-12-09 17:00": "cows",
-      "2026-12-09 21:30": "apples",
-      "2026-12-09 02:00": "big-ben",
       "2026-12-10 17:00": "magnets",
       "2026-12-10 21:30": "fingernails",
       "2026-12-10 02:00": "the-biggest-animals",
@@ -162,34 +162,13 @@
       "2026-12-15 02:00": "ants",
       "2026-12-16 17:00": "computers",
       "2026-12-16 21:30": "pirates",
-      "2026-12-16 02:00": "spiders"
+      "2026-12-16 02:00": "spiders",
+      "2026-12-17 17:00": "ears",
+      "2026-12-17 21:30": "rome",
+      "2026-12-17 02:00": "light"
     }
   },
   "posts": [
-    {
-      "id": "6b1699f1f433b61c3294c100",
-      "lang": "en",
-      "topic": "hair",
-      "title": "hair",
-      "when": "2026-12-07T17:16:00",
-      "checked": true
-    },
-    {
-      "id": "6b169b95923176efe263066d",
-      "lang": "en",
-      "topic": "pluto",
-      "title": "Pluto",
-      "when": "2026-12-07T21:49:00",
-      "checked": true
-    },
-    {
-      "id": "6b169d0a6b7064e0943e2214",
-      "lang": "en",
-      "topic": "the-telephone",
-      "title": "the telephone",
-      "when": "2026-12-08T02:20:00",
-      "checked": true
-    },
     {
       "id": "6b18030f362b5c731f28fd49",
       "lang": "en",
@@ -387,21 +366,45 @@
       "lang": "en",
       "topic": "computers",
       "title": "computers",
-      "when": "2026-12-16T16:51:00"
+      "when": "2026-12-16T16:51:00",
+      "checked": true
     },
     {
       "id": "6b21e276e36f9631b9d0eed9",
       "lang": "en",
       "topic": "pirates",
       "title": "pirates",
-      "when": "2026-12-16T21:03:00"
+      "when": "2026-12-16T21:03:00",
+      "checked": true
     },
     {
       "id": "6b21e3ee3a49291579360f3c",
       "lang": "en",
       "topic": "spiders",
       "title": "spiders",
-      "when": "2026-12-17T01:30:00"
+      "when": "2026-12-17T01:30:00",
+      "checked": true
+    },
+    {
+      "id": "6b2345d0b48b018ef6691e4d",
+      "lang": "en",
+      "topic": "ears",
+      "title": "ears",
+      "when": "2026-12-17T17:32:00"
+    },
+    {
+      "id": "6b2346e617409493ca4ac90c",
+      "lang": "en",
+      "topic": "rome",
+      "title": "Rome",
+      "when": "2026-12-17T21:09:00"
+    },
+    {
+      "id": "6b2347ea66ddd7814c02b916",
+      "lang": "en",
+      "topic": "light",
+      "title": "light",
+      "when": "2026-12-18T02:34:00"
     }
   ]
 }
