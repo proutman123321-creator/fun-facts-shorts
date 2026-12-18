@@ -138,13 +138,13 @@
     "spiders",
     "ears",
     "rome",
-    "light"
+    "light",
+    "tulips",
+    "the-milky-way",
+    "the-bermuda-triangle"
   ],
   "slots": {
     "en": {
-      "2026-12-10 17:00": "magnets",
-      "2026-12-10 21:30": "fingernails",
-      "2026-12-10 02:00": "the-biggest-animals",
       "2026-12-11 17:00": "the-word-ok",
       "2026-12-11 21:30": "neutron-stars",
       "2026-12-11 02:00": "pigs",
@@ -165,34 +165,13 @@
       "2026-12-16 02:00": "spiders",
       "2026-12-17 17:00": "ears",
       "2026-12-17 21:30": "rome",
-      "2026-12-17 02:00": "light"
+      "2026-12-17 02:00": "light",
+      "2026-12-18 17:00": "tulips",
+      "2026-12-18 21:30": "the-milky-way",
+      "2026-12-18 02:00": "the-bermuda-triangle"
     }
   },
   "posts": [
-    {
-      "id": "6b18030f362b5c731f28fd49",
-      "lang": "en",
-      "topic": "medieval-knights",
-      "title": "medieval knights",
-      "when": "2026-12-08T17:02:00",
-      "checked": true
-    },
-    {
-      "id": "6b18046e2459510c628929eb",
-      "lang": "en",
-      "topic": "anglerfish",
-      "title": "anglerfish",
-      "when": "2026-12-08T21:36:00",
-      "checked": true
-    },
-    {
-      "id": "6b1805e1ceaf986d2e3fb330",
-      "lang": "en",
-      "topic": "memory",
-      "title": "memory",
-      "when": "2026-12-09T02:35:00",
-      "checked": true
-    },
     {
       "id": "6b196aafa87ba9579752ae2b",
       "lang": "en",
@@ -390,21 +369,45 @@
       "lang": "en",
       "topic": "ears",
       "title": "ears",
-      "when": "2026-12-17T17:32:00"
+      "when": "2026-12-17T17:32:00",
+      "checked": true
     },
     {
       "id": "6b2346e617409493ca4ac90c",
       "lang": "en",
       "topic": "rome",
       "title": "Rome",
-      "when": "2026-12-17T21:09:00"
+      "when": "2026-12-17T21:09:00",
+      "checked": true
     },
     {
       "id": "6b2347ea66ddd7814c02b916",
       "lang": "en",
       "topic": "light",
       "title": "light",
-      "when": "2026-12-18T02:34:00"
+      "when": "2026-12-18T02:34:00",
+      "checked": true
+    },
+    {
+      "id": "6b249760678fe7cdd15c1154",
+      "lang": "en",
+      "topic": "tulips",
+      "title": "tulips",
+      "when": "2026-12-18T16:51:00"
+    },
+    {
+      "id": "6b24986e8c710f913dcefed3",
+      "lang": "en",
+      "topic": "the-milky-way",
+      "title": "the Milky Way",
+      "when": "2026-12-18T21:53:00"
+    },
+    {
+      "id": "6b249970dd9735f2daf462fe",
+      "lang": "en",
+      "topic": "the-bermuda-triangle",
+      "title": "the Bermuda Triangle",
+      "when": "2026-12-19T01:58:00"
     }
   ]
 }
