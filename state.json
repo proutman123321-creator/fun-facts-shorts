@@ -141,13 +141,13 @@
     "light",
     "tulips",
     "the-milky-way",
-    "the-bermuda-triangle"
+    "the-bermuda-triangle",
+    "the-smallest-animals",
+    "palindromes",
+    "avocados"
   ],
   "slots": {
     "en": {
-      "2026-12-11 17:00": "the-word-ok",
-      "2026-12-11 21:30": "neutron-stars",
-      "2026-12-11 02:00": "pigs",
       "2026-12-12 17:00": "castles",
       "2026-12-12 21:30": "roses",
       "2026-12-12 02:00": "the-internet",
@@ -168,34 +168,13 @@
       "2026-12-17 02:00": "light",
       "2026-12-18 17:00": "tulips",
       "2026-12-18 21:30": "the-milky-way",
-      "2026-12-18 02:00": "the-bermuda-triangle"
+      "2026-12-18 02:00": "the-bermuda-triangle",
+      "2026-12-19 17:00": "the-smallest-animals",
+      "2026-12-19 21:30": "palindromes",
+      "2026-12-19 02:00": "avocados"
     }
   },
   "posts": [
-    {
-      "id": "6b196aafa87ba9579752ae2b",
-      "lang": "en",
-      "topic": "cows",
-      "title": "cows",
-      "when": "2026-12-09T16:26:00",
-      "checked": true
-    },
-    {
-      "id": "6b196bd7a42ed980c77af573",
-      "lang": "en",
-      "topic": "apples",
-      "title": "apples",
-      "when": "2026-12-09T21:20:00",
-      "checked": true
-    },
-    {
-      "id": "6b196d244cb93dd75f61404f",
-      "lang": "en",
-      "topic": "big-ben",
-      "title": "Big Ben",
-      "when": "2026-12-10T02:13:00",
-      "checked": true
-    },
     {
       "id": "6b1ad9367e106e83345b9f69",
       "lang": "en",
@@ -393,21 +372,45 @@
       "lang": "en",
       "topic": "tulips",
       "title": "tulips",
-      "when": "2026-12-18T16:51:00"
+      "when": "2026-12-18T16:51:00",
+      "checked": true
     },
     {
       "id": "6b24986e8c710f913dcefed3",
       "lang": "en",
       "topic": "the-milky-way",
       "title": "the Milky Way",
-      "when": "2026-12-18T21:53:00"
+      "when": "2026-12-18T21:53:00",
+      "checked": true
     },
     {
       "id": "6b249970dd9735f2daf462fe",
       "lang": "en",
       "topic": "the-bermuda-triangle",
       "title": "the Bermuda Triangle",
-      "when": "2026-12-19T01:58:00"
+      "when": "2026-12-19T01:58:00",
+      "checked": true
+    },
+    {
+      "id": "6b26390534beeab7721a9d8f",
+      "lang": "en",
+      "topic": "the-smallest-animals",
+      "title": "the smallest animals",
+      "when": "2026-12-19T16:50:00"
+    },
+    {
+      "id": "6b263aca777775a25199d457",
+      "lang": "en",
+      "topic": "palindromes",
+      "title": "palindromes",
+      "when": "2026-12-19T21:02:00"
+    },
+    {
+      "id": "6b263c28a1b9017ed0a9e36e",
+      "lang": "en",
+      "topic": "avocados",
+      "title": "avocados",
+      "when": "2026-12-20T02:21:00"
     }
   ]
 }
