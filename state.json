@@ -144,13 +144,13 @@
     "the-bermuda-triangle",
     "the-smallest-animals",
     "palindromes",
-    "avocados"
+    "avocados",
+    "snakes",
+    "napoleon",
+    "deja-vu"
   ],
   "slots": {
     "en": {
-      "2026-12-12 17:00": "castles",
-      "2026-12-12 21:30": "roses",
-      "2026-12-12 02:00": "the-internet",
       "2026-12-13 17:00": "giant-squid",
       "2026-12-13 21:30": "chickens",
       "2026-12-13 02:00": "tokyo",
@@ -171,34 +171,13 @@
       "2026-12-18 02:00": "the-bermuda-triangle",
       "2026-12-19 17:00": "the-smallest-animals",
       "2026-12-19 21:30": "palindromes",
-      "2026-12-19 02:00": "avocados"
+      "2026-12-19 02:00": "avocados",
+      "2026-12-20 17:00": "snakes",
+      "2026-12-20 21:30": "napoleon",
+      "2026-12-20 02:00": "deja-vu"
     }
   },
   "posts": [
-    {
-      "id": "6b1ad9367e106e83345b9f69",
-      "lang": "en",
-      "topic": "magnets",
-      "title": "magnets",
-      "when": "2026-12-10T18:19:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ada468959c2a80efcfd43",
-      "lang": "en",
-      "topic": "fingernails",
-      "title": "fingernails",
-      "when": "2026-12-10T21:06:00",
-      "checked": true
-    },
-    {
-      "id": "6b1adb755f48c7acb42a29d9",
-      "lang": "en",
-      "topic": "the-biggest-animals",
-      "title": "the biggest animals",
-      "when": "2026-12-11T01:32:00",
-      "checked": true
-    },
     {
       "id": "6b1c3ddd59494a9dcee39b97",
       "lang": "en",
@@ -396,21 +375,45 @@
       "lang": "en",
       "topic": "the-smallest-animals",
       "title": "the smallest animals",
-      "when": "2026-12-19T16:50:00"
+      "when": "2026-12-19T16:50:00",
+      "checked": true
     },
     {
       "id": "6b263aca777775a25199d457",
       "lang": "en",
       "topic": "palindromes",
       "title": "palindromes",
-      "when": "2026-12-19T21:02:00"
+      "when": "2026-12-19T21:02:00",
+      "checked": true
     },
     {
       "id": "6b263c28a1b9017ed0a9e36e",
       "lang": "en",
       "topic": "avocados",
       "title": "avocados",
-      "when": "2026-12-20T02:21:00"
+      "when": "2026-12-20T02:21:00",
+      "checked": true
+    },
+    {
+      "id": "6b278c94b0058264e03025c0",
+      "lang": "en",
+      "topic": "snakes",
+      "title": "snakes",
+      "when": "2026-12-20T17:04:00"
+    },
+    {
+      "id": "6b278e15348d2ef7aaddb8e3",
+      "lang": "en",
+      "topic": "napoleon",
+      "title": "Napoleon",
+      "when": "2026-12-20T21:20:00"
+    },
+    {
+      "id": "6b278fe65da138ae7d8387bd",
+      "lang": "en",
+      "topic": "deja-vu",
+      "title": "deja vu",
+      "when": "2026-12-21T02:20:00"
     }
   ]
 }
