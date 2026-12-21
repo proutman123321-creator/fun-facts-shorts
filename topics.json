@@ -4858,5 +4858,1625 @@
     "hook": {
       "en": "Your liver can regrow to its full size."
     }
+  },
+  {
+    "id": "pandas",
+    "category": "Animals",
+    "title": {
+      "en": "pandas"
+    },
+    "keywords": [
+      "panda bear eating bamboo",
+      "panda bamboo forest",
+      "giant panda cub",
+      "panda zoo"
+    ],
+    "hashtags": {
+      "en": "#panda #bamboo #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Giant pandas spend up to fourteen hours a day eating, almost all of it bamboo. Yet they have the short gut of a meat eater and digest little of it, so they must eat twelve to thirty eight kilograms daily.",
+        "Pandas have a bony growth on each front paw that works like a thumb. It is really an enlarged wrist bone, and it lets them grip bamboo stalks firmly, strip off the leaves, and hold food while sitting upright.",
+        "A newborn giant panda is pink, almost hairless, and can weigh less than a stick of butter, only about one hundred grams. Its mother is roughly nine hundred times heavier, one of the biggest size gaps among mammals.",
+        "The black and white fur of a giant panda puzzled scientists. A two thousand seventeen study suggested white fur helps pandas hide in snow, dark fur blends into shade, and dark ears and eye patches help them recognize each other."
+      ]
+    },
+    "hook": {
+      "en": "Baby pandas are tinier than a stick of butter."
+    }
+  },
+  {
+    "id": "shooting-stars",
+    "category": "Space",
+    "title": {
+      "en": "shooting stars"
+    },
+    "keywords": [
+      "meteor shower night sky",
+      "shooting star night",
+      "milky way stars",
+      "comet in space"
+    ],
+    "hashtags": {
+      "en": "#shootingstars #meteors #space #astronomy"
+    },
+    "facts": {
+      "en": [
+        "A shooting star is really a meteor, a streak of light made when a small piece of space rock hits our atmosphere at tremendous speed. The air in front of it is squeezed and heats up, making it glow.",
+        "Most meteors are no bigger than a grain of sand or a small pebble. They usually burn up around eighty to one hundred kilometers above the ground, so almost none of them ever reach the surface.",
+        "Shooting stars are not stars at all. Real stars are enormous, far away balls of burning gas, while a shooting star is a tiny bit of dust or rock, often left by a comet, burning up just above our heads.",
+        "Meteor showers happen when Earth passes through a trail of dust left behind by a comet. The Perseids every August come from comet Swift Tuttle, and under dark skies you can see up to about one hundred meteors an hour."
+      ]
+    },
+    "hook": {
+      "en": "Shooting stars are not stars at all."
+    }
+  },
+  {
+    "id": "nightmares",
+    "category": "Psychology",
+    "title": {
+      "en": "nightmares"
+    },
+    "keywords": [
+      "nightmare sleeping bed",
+      "dark bedroom night",
+      "sleeping person dream",
+      "moonlight bedroom"
+    ],
+    "hashtags": {
+      "en": "#nightmares #sleep #dreams #psychology"
+    },
+    "facts": {
+      "en": [
+        "A nightmare is a vivid, frightening dream that wakes you up. Most happen during rapid eye movement sleep, which is longer in the second half of the night, so early morning is the favorite time for them.",
+        "Nightmares are most common in children, especially between the ages of about three and six. Most kids grow out of them, though many adults still have a few nightmares every year, often when they are stressed or tired.",
+        "Doctors help people with frequent nightmares using imagery rehearsal. While awake, the person writes down the nightmare, changes the ending into something harmless or even happy, and practices the new version in their mind. Studies show this often reduces nightmares.",
+        "During a nightmare your body reacts as if the danger were real, so your heart may race and you may sweat, even though you are safe in bed. Stress and a lack of sleep can make nightmares more likely."
+      ]
+    },
+    "hook": {
+      "en": "You can train yourself to rewrite your nightmares."
+    }
+  },
+  {
+    "id": "hydrothermal-vents",
+    "category": "Ocean",
+    "title": {
+      "en": "hydrothermal vents"
+    },
+    "keywords": [
+      "hydrothermal vent deep sea",
+      "deep ocean underwater",
+      "tube worms ocean floor",
+      "submarine underwater volcano"
+    ],
+    "hashtags": {
+      "en": "#hydrothermalvents #deepsea #ocean #marinelife"
+    },
+    "facts": {
+      "en": [
+        "Hydrothermal vents are cracks in the seafloor where water heated by magma shoots out. Some vents, called black smokers, release fluid hotter than three hundred fifty degrees Celsius, yet the huge pressure keeps that water from boiling.",
+        "Scientists first saw hydrothermal vents in nineteen seventy seven near the Galapagos Islands, using the submarine Alvin. They were stunned to find crowds of giant worms, clams, and crabs living in total darkness, far from any sunlight.",
+        "Deep sea creatures near vents live on chemicals, not sunlight. Bacteria turn the hydrogen sulfide in vent water into energy, called chemosynthesis. Giant tube worms, which can grow over two meters long, have no mouth and rely on these bacteria.",
+        "Some scientists think life on Earth may have begun near hydrothermal vents, which offer heat, chemicals, and energy. Saturn's moon Enceladus seems to have similar vents under its icy shell, making it a target in the search for alien life."
+      ]
+    },
+    "hook": {
+      "en": "Deep sea creatures feed on chemicals, not sunlight."
+    }
+  },
+  {
+    "id": "machu-picchu",
+    "category": "History",
+    "title": {
+      "en": "Machu Picchu"
+    },
+    "keywords": [
+      "machu picchu peru",
+      "machu picchu mountains",
+      "inca ruins andes",
+      "llama andes"
+    ],
+    "hashtags": {
+      "en": "#machupicchu #peru #inca #history"
+    },
+    "facts": {
+      "en": [
+        "Machu Picchu was built around the middle of the fourteen hundreds, probably as a royal estate for the Inca emperor Pachacuti. It sits about two thousand four hundred meters above sea level, high in the Andes mountains of Peru.",
+        "Most of the outside world did not know about Machu Picchu until nineteen eleven, when American explorer Hiram Bingham was led there by local farmers. Some local families already knew the site and farmed its old terraces.",
+        "Many Machu Picchu walls were built without any mortar. Inca masons cut the stones so exactly that they fit together tightly, and the slightly tilted walls can shift without falling, which helps them survive earthquakes in this earthquake zone.",
+        "The Inca had no iron tools, no wheeled carts, and no writing like ours, yet they built Machu Picchu. They used stone hammers, bronze tools, ropes, and large teams of workers, and kept records using knotted cords called quipu."
+      ]
+    },
+    "hook": {
+      "en": "Machu Picchu stands without any mortar holding it."
+    }
+  },
+  {
+    "id": "the-hottest-places-on-earth",
+    "category": "Records",
+    "title": {
+      "en": "the hottest places on Earth"
+    },
+    "keywords": [
+      "death valley desert heat",
+      "desert sand dunes",
+      "hot desert sun",
+      "dry cracked desert"
+    ],
+    "hashtags": {
+      "en": "#hottestplaces #desert #deathvalley #earthfacts"
+    },
+    "facts": {
+      "en": [
+        "Death Valley in California holds the official record for the hottest air temperature, fifty six point seven degrees Celsius, recorded in July nineteen thirteen. Some experts question that old reading, but it is still the record recognized worldwide.",
+        "Dallol in Ethiopia has one of the highest average temperatures on Earth, about thirty four degrees Celsius all year round. It is a strange landscape of colorful salt flats, acid pools, and steaming vents.",
+        "Satellites measure ground temperatures, which get far hotter than air temperatures. In the Lut Desert of Iran, satellites recorded a surface temperature of about seventy degrees Celsius, hot enough to burn bare skin, so nobody could stand there for long.",
+        "The hottest places are also among the driest. Death Valley gets only about sixty millimeters of rain a year, and sweat evaporates so quickly in the dry air that visitors may hardly notice how much water they are losing."
+      ]
+    },
+    "hook": {
+      "en": "Some desert ground gets too hot to stand on."
+    }
+  },
+  {
+    "id": "sign-language",
+    "category": "Words",
+    "title": {
+      "en": "sign language"
+    },
+    "keywords": [
+      "sign language hands",
+      "deaf people communicating",
+      "hands signing communication",
+      "sign language interpreter"
+    ],
+    "hashtags": {
+      "en": "#signlanguage #deafculture #languages #communication"
+    },
+    "facts": {
+      "en": [
+        "Sign languages are full natural languages with their own grammar, not just spoken words turned into gestures. They use hand shapes, movement, facial expressions, and body position, and a signer can tell a joke or recite a poem.",
+        "The World Federation of the Deaf says about seventy million deaf people use sign language worldwide. There are more than three hundred different sign languages in use today, each one shaped by its own community.",
+        "There is no single sign language for the whole world. American Sign Language and British Sign Language are very different, and users often cannot understand each other. American Sign Language is actually closer to French Sign Language, because of history.",
+        "In Nicaragua in the nineteen eighties, deaf children brought together at new schools invented a brand new sign language, now called Nicaraguan Sign Language. Linguists could watch a language being born, as each new group of children made it richer."
+      ]
+    },
+    "hook": {
+      "en": "There is no single sign language for the whole world."
+    }
+  },
+  {
+    "id": "niagara-falls",
+    "category": "Places",
+    "title": {
+      "en": "Niagara Falls"
+    },
+    "keywords": [
+      "niagara falls water",
+      "waterfall rainbow mist",
+      "niagara river",
+      "canada waterfall"
+    ],
+    "hashtags": {
+      "en": "#niagarafalls #waterfall #canada #places"
+    },
+    "facts": {
+      "en": [
+        "Niagara Falls is really three waterfalls: Horseshoe Falls, American Falls, and the small Bridal Veil Falls. During peak season, around two thousand eight hundred cubic meters of water pour over the edge every single second.",
+        "The falls were carved by ice. About twelve thousand years ago, meltwater from the last ice age began pouring over a cliff, and the edge has been wearing back upstream ever since, on average by around one meter each year.",
+        "In nineteen sixty nine, engineers switched off the American Falls. They built a dam upstream and diverted the water for several months, so they could study the rock and the pile of boulders at the bottom. Then the water returned.",
+        "At night and in cooler months, a large share of the river is diverted into tunnels to make hydroelectric power. A treaty between Canada and the United States requires a minimum amount of water to keep flowing over the falls."
+      ]
+    },
+    "hook": {
+      "en": "Engineers once switched off Niagara Falls."
+    }
+  },
+  {
+    "id": "diamonds",
+    "category": "Science",
+    "title": {
+      "en": "diamonds"
+    },
+    "keywords": [
+      "diamond gemstone sparkle",
+      "diamond jewelry",
+      "rough diamond crystal",
+      "diamond ring"
+    ],
+    "hashtags": {
+      "en": "#diamonds #gemstones #geology #science"
+    },
+    "facts": {
+      "en": [
+        "A diamond is made of pure carbon, the same element as pencil lead. The only difference is how the atoms are arranged. In a diamond, each carbon atom links to four others in a strong, rigid pattern.",
+        "Diamond is the hardest natural material, but hard is not the same as unbreakable. A sharp hit in the right direction can chip or split a diamond, because it breaks easily along certain flat planes inside its crystal.",
+        "Most natural diamonds are far older than the dinosaurs. They formed one to three and a half billion years ago, around one hundred fifty kilometers underground, and were carried up fast in rare volcanic eruptions through rock pipes called kimberlite.",
+        "Scientists can make diamonds in a laboratory, using extreme heat and pressure or a carbon rich gas. Lab grown diamonds are real diamonds with the same crystal structure, and diamond is also widely used on cutting tools."
+      ]
+    },
+    "hook": {
+      "en": "Most diamonds are far older than the dinosaurs."
+    }
+  },
+  {
+    "id": "polar-bears",
+    "category": "Animals",
+    "title": {
+      "en": "polar bears"
+    },
+    "keywords": [
+      "polar bear arctic",
+      "polar bear snow",
+      "polar bear ice",
+      "arctic wildlife"
+    ],
+    "hashtags": {
+      "en": "#polarbear #arctic #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "A polar bear's sense of smell is amazing. It can smell a seal hidden under a meter of snow and ice, and it can pick up the scent of prey from about a kilometer away.",
+        "Polar bears are strong swimmers with slightly webbed front paws. One female tracked by scientists swam for nine days without stopping, covering more than six hundred kilometers in the Beaufort Sea, and she lost a lot of weight.",
+        "Polar bear fur is not actually white. Each hair is clear and the fur only looks white because it scatters light, much like snow does. Under all that fur, a polar bear's skin is black, which helps it absorb warmth.",
+        "Polar bears are among the largest land carnivores. A big male can weigh around five hundred kilograms and stand over three meters tall on his hind legs, while newborn cubs weigh only about six hundred grams."
+      ]
+    },
+    "hook": {
+      "en": "Polar bear fur isn't actually white."
+    }
+  },
+  {
+    "id": "carrots",
+    "category": "Food",
+    "title": {
+      "en": "carrots"
+    },
+    "keywords": [
+      "carrots vegetable garden",
+      "carrot harvest",
+      "purple carrots",
+      "carrots farm"
+    ],
+    "hashtags": {
+      "en": "#carrots #vegetables #food #foodhistory"
+    },
+    "facts": {
+      "en": [
+        "Carrots were first grown in what is now Iran and Afghanistan, more than a thousand years ago. Those early carrots had thin, bitter roots, very different from the sweet orange carrots we buy in shops today.",
+        "A carrot is a root that stores sugar for the plant. Carrots take two years to complete their life cycle, and in the second year, if left in the ground, they send up a tall, lacy white flower.",
+        "The first farmed carrots weren't orange. They were mostly purple, yellow, and white, and orange ones appeared in Europe around the sixteen hundreds, probably through natural changes. Today you can still buy purple, red, and white carrots.",
+        "Eating carrots does not give you night vision. That idea came from a World War Two story spread by Britain to hide its use of radar. Carrots do contain beta carotene, which your body turns into vitamin A."
+      ]
+    },
+    "hook": {
+      "en": "The first farmed carrots weren't orange."
+    }
+  },
+  {
+    "id": "the-kidneys",
+    "category": "Human body",
+    "title": {
+      "en": "the kidneys"
+    },
+    "keywords": [
+      "kidney anatomy",
+      "human body anatomy",
+      "water drinking glass",
+      "medical anatomy model"
+    ],
+    "hashtags": {
+      "en": "#kidneys #humanbody #health #anatomy"
+    },
+    "facts": {
+      "en": [
+        "Each kidney is about the size of a fist, and you have two of them, tucked on either side of your spine. Each one contains around one million tiny filters called nephrons.",
+        "Every day your kidneys filter about one hundred eighty liters of fluid out of your blood, yet you make only one or two liters of urine. Most of the water and useful minerals are taken back into the body.",
+        "Your body holds only about five liters of blood, so your kidneys filter all of it dozens of times each day. They remove waste, balance salts and water, and help control your blood pressure, all without you noticing.",
+        "You can live a normal life with just one kidney. Many people are born with one and never know, and living donors give one kidney to save another person. The remaining kidney grows a little larger to do more work."
+      ]
+    },
+    "hook": {
+      "en": "Your kidneys filter your blood dozens of times daily."
+    }
+  },
+  {
+    "id": "moss",
+    "category": "Plants",
+    "title": {
+      "en": "moss"
+    },
+    "keywords": [
+      "moss forest green",
+      "moss on rocks",
+      "sphagnum moss bog",
+      "moss close up"
+    ],
+    "hashtags": {
+      "en": "#moss #plants #nature #botany"
+    },
+    "facts": {
+      "en": [
+        "Moss is one of the oldest groups of land plants, going back more than four hundred million years. It has no real roots, flowers, or seeds. It soaks up water through its tiny leaves and spreads using spores.",
+        "There are around twelve thousand species of moss, living everywhere from deserts to Antarctica. Some can dry out completely and look dead, then turn green again within hours of getting wet. Mosses are very tough.",
+        "Moss was once used as a wound bandage. During the First World War, sphagnum moss was gathered in large amounts to make dressings, because it can soak up many times its own weight in liquid and may help fight germs.",
+        "Sphagnum moss forms peat bogs, which store enormous amounts of carbon. Peatlands cover only a small part of the planet's land, yet scientists estimate they hold about as much carbon as all the world's forests, or even more."
+      ]
+    },
+    "hook": {
+      "en": "Moss was once used as a wound bandage."
+    }
+  },
+  {
+    "id": "cameras",
+    "category": "Inventions",
+    "title": {
+      "en": "cameras"
+    },
+    "keywords": [
+      "vintage camera",
+      "old film camera",
+      "camera lens close up",
+      "photographer camera"
+    ],
+    "hashtags": {
+      "en": "#cameras #photography #inventions #history"
+    },
+    "facts": {
+      "en": [
+        "The oldest surviving photograph was taken by Nicephore Niepce in France around eighteen twenty six or eighteen twenty seven. It shows the view from his upstairs window, and the picture took many hours to record.",
+        "In eighteen eighty eight, George Eastman launched the Kodak camera with a simple promise: you press the button, we do the rest. The camera came loaded with film, and you mailed it back to the company to be developed.",
+        "The very first photograph needed hours to take. Niepce used a metal plate coated with bitumen, a kind of tar that hardens in light, and left it in a camera pointed out of his window for at least several hours.",
+        "The first digital camera was built in nineteen seventy five by Kodak engineer Steven Sasson. It was the size of a toaster, recorded black and white pictures onto a cassette tape, and each picture took twenty three seconds to save."
+      ]
+    },
+    "hook": {
+      "en": "The very first photograph needed hours to take."
+    }
+  },
+  {
+    "id": "the-international-space-station",
+    "category": "Space",
+    "title": {
+      "en": "the International Space Station"
+    },
+    "keywords": [
+      "space station orbit earth",
+      "international space station",
+      "earth from space",
+      "astronaut space station"
+    ],
+    "hashtags": {
+      "en": "#spacestation #iss #space #nasa"
+    },
+    "facts": {
+      "en": [
+        "The International Space Station travels at about twenty eight thousand kilometers an hour, circling the whole Earth roughly once every ninety minutes. That adds up to about sixteen trips around our planet in a single day.",
+        "With its giant solar panels, the station is about as big as a football field, and inside it has more living space than a six bedroom house. People have lived on it continuously since November of the year two thousand.",
+        "Because the station orbits so fast, the crew sees about sixteen sunrises and sixteen sunsets every day. To keep their body clocks steady, astronauts follow Greenwich time and sleep in small cabins with the lights switched off.",
+        "The space station is often called the most expensive object ever built, and you can see it from the ground. Just after sunset or before sunrise, it looks like a very bright, fast moving star crossing the sky in minutes."
+      ]
+    },
+    "hook": {
+      "en": "Astronauts see about sixteen sunrises every day."
+    }
+  },
+  {
+    "id": "stonehenge",
+    "category": "History",
+    "title": {
+      "en": "Stonehenge"
+    },
+    "keywords": [
+      "stonehenge england",
+      "stonehenge sunset",
+      "ancient stone monument",
+      "standing stones landscape"
+    ],
+    "hashtags": {
+      "en": "#stonehenge #england #prehistory #history"
+    },
+    "facts": {
+      "en": [
+        "Stonehenge in southern England was built in stages, starting about five thousand years ago. The big sarsen stones were put up about four and a half thousand years ago, long before iron was used in Britain.",
+        "The tallest sarsen stones are about seven meters high, and the heavier ones weigh around twenty five tonnes. The builders had no metal tools or wheeled carts, so they probably used stone hammers, ropes, and wooden sledges.",
+        "Some stones came from far away. The smaller bluestones come from the Preseli Hills in Wales, about two hundred forty kilometers off, and a two thousand twenty four study traced the Altar Stone to Scotland, some seven hundred fifty kilometers.",
+        "Nobody knows for sure what Stonehenge was for. Ideas include a burial place, a ceremonial site, and a calendar, since its main axis lines up with the midsummer sunrise and midwinter sunset, and crowds still gather there for the solstices."
+      ]
+    },
+    "hook": {
+      "en": "Some Stonehenge stones came from hundreds of kilometers away."
+    }
+  },
+  {
+    "id": "camels",
+    "category": "Animals",
+    "title": {
+      "en": "camels"
+    },
+    "keywords": [
+      "camel desert",
+      "camel caravan sand",
+      "dromedary camel",
+      "camel sahara"
+    ],
+    "hashtags": {
+      "en": "#camel #desert #animals #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "A camel's hump is made of fat, not water. The fat is an energy store, so when food is scarce the hump shrinks and may flop to one side. It plumps up again once the camel eats well.",
+        "A very thirsty camel can drink about one hundred liters of water in around ten minutes. Its oval shaped red blood cells can swell a lot without bursting, which helps it cope with such sudden rehydration.",
+        "Camels have three eyelids to fight sandstorms. One is thin and see through, wiping sand off the eye while still letting light through. They also have two rows of long lashes and nostrils they can close.",
+        "Camels handle heat in clever ways. A dehydrated camel lets its body temperature rise from about thirty four to about forty one degrees Celsius during the day before it starts to sweat, saving a lot of water."
+      ]
+    },
+    "hook": {
+      "en": "Camels have three eyelids to fight sandstorms."
+    }
+  },
+  {
+    "id": "bioluminescence",
+    "category": "Ocean",
+    "title": {
+      "en": "bioluminescence"
+    },
+    "keywords": [
+      "bioluminescent jellyfish",
+      "glowing ocean waves",
+      "deep sea jellyfish",
+      "squid underwater"
+    ],
+    "hashtags": {
+      "en": "#bioluminescence #ocean #deepsea #marinelife"
+    },
+    "facts": {
+      "en": [
+        "Bioluminescence is light made by living things through a chemical reaction. It usually involves a molecule called luciferin and an enzyme called luciferase, and it makes very little heat, which is why people call it cold light.",
+        "Tiny glowing plankton called dinoflagellates can light up ocean waves in electric blue when disturbed, a sight that sometimes appears on beaches at night. Fireflies are the best known glowing animals on land, but the sea has far more.",
+        "Most animals in the deep ocean make their own light. A study off California found about three quarters of animals swimming in open water were bioluminescent, using the glow to hunt, hide, or warn others.",
+        "The Hawaiian bobtail squid keeps glowing bacteria in a special organ. The light matches the moonlight shining down, so the squid casts no shadow, which helps hide it from predators swimming below."
+      ]
+    },
+    "hook": {
+      "en": "Most animals in the deep ocean make their own light."
+    }
+  },
+  {
+    "id": "the-sahara",
+    "category": "Places",
+    "title": {
+      "en": "the Sahara"
+    },
+    "keywords": [
+      "sahara desert dunes",
+      "sahara sand",
+      "desert camels sahara",
+      "desert sunset dunes"
+    ],
+    "hashtags": {
+      "en": "#sahara #desert #africa #earthfacts"
+    },
+    "facts": {
+      "en": [
+        "The Sahara is the largest hot desert in the world, covering around nine million square kilometers, nearly the size of the United States. It stretches across eleven countries in North Africa, from the Atlantic Ocean to the Red Sea.",
+        "Only about a quarter of the Sahara is sand dunes. Much of it is rocky plateaus, gravel plains, and mountains. The Emi Koussi volcano in Chad rises to about three thousand four hundred meters.",
+        "The Sahara used to be green. Between about eleven thousand and five thousand years ago, shifts in Earth's orbit brought heavy monsoon rains, and the region had lakes, grassland, hippos, and people who left rock paintings of cattle and swimmers.",
+        "Dust from the Sahara crosses the Atlantic Ocean every year. It carries minerals that fertilize the Amazon rainforest, and a large share of the phosphorus comes from a dried lake bed in Chad called the Bodele Depression."
+      ]
+    },
+    "hook": {
+      "en": "The Sahara used to be green and full of lakes."
+    }
+  },
+  {
+    "id": "glass",
+    "category": "Science",
+    "title": {
+      "en": "glass"
+    },
+    "keywords": [
+      "glass blowing",
+      "molten glass",
+      "glass bottles",
+      "lightning storm"
+    ],
+    "hashtags": {
+      "en": "#glass #science #materials #chemistry"
+    },
+    "facts": {
+      "en": [
+        "Glass is made mostly from sand, plus soda ash and limestone, melted at about seventeen hundred degrees Celsius. When it cools without forming crystals, it becomes a hard, transparent solid. People have made glass for thousands of years.",
+        "Glass is not a slowly flowing liquid, despite the old story that old windows are thicker at the bottom. Old panes were made unevenly by hand, and builders often placed the heavier edge down.",
+        "Lightning can turn sand into natural glass. When a bolt strikes sand it can melt it instantly, leaving behind a branching, hollow glass tube called a fulgurite, which is often found buried in beaches and deserts.",
+        "Prince Rupert's drops are glass teardrops made by dripping hot glass into cold water. The thick head can survive a hammer blow, but snipping the thin tail makes the whole drop explode into powder."
+      ]
+    },
+    "hook": {
+      "en": "Lightning can turn sand into natural glass."
+    }
+  },
+  {
+    "id": "zebras",
+    "category": "Animals",
+    "title": {
+      "en": "zebras"
+    },
+    "keywords": [
+      "zebra herd savanna",
+      "zebra stripes",
+      "zebra africa",
+      "zebras grazing"
+    ],
+    "hashtags": {
+      "en": "#zebra #africa #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Every zebra has its own stripe pattern, rather like a human fingerprint. Scientists think young foals learn their mother's pattern within days, which helps them stay close to her in a huge, confusing herd.",
+        "Zebras are wild relatives of horses, but they have never been successfully tamed, because they are famously jumpy and quick to kick and bite. Their kicks have been known to injure lions.",
+        "Scientists think zebra stripes work as a fly repellent. A two thousand nineteen study found that biting flies landed far less successfully on horses wearing zebra striped coats, which may explain why the stripes evolved.",
+        "Zebras travel long distances. In Namibia and Botswana, zebras walk roughly two hundred fifty kilometers each way between their dry season and rainy season grounds, which researchers describe as the longest known land migration in Africa."
+      ]
+    },
+    "hook": {
+      "en": "Zebra stripes may work as a fly repellent."
+    }
+  },
+  {
+    "id": "the-lungs",
+    "category": "Human body",
+    "title": {
+      "en": "the lungs"
+    },
+    "keywords": [
+      "lungs anatomy",
+      "breathing deep air",
+      "human body anatomy",
+      "medical x ray"
+    ],
+    "hashtags": {
+      "en": "#lungs #humanbody #breathing #anatomy"
+    },
+    "facts": {
+      "en": [
+        "Adult lungs can hold about six liters of air at most, but you use only about half a liter in each normal breath. Most people breathe twelve to twenty times every minute while resting.",
+        "Your lungs contain around three hundred million tiny air sacs called alveoli. Spread flat, their surface would cover roughly fifty to seventy square meters, far more than your skin, and it is where oxygen passes into your blood.",
+        "Your two lungs are not the same size. The left lung is smaller and has two lobes, while the right lung is bigger and has three, because your heart needs room on the left side of your chest.",
+        "Lungs contain no muscles of their own. Breathing is done mainly by the diaphragm, a dome shaped muscle under the lungs. When it tightens and flattens, your chest expands and air rushes in."
+      ]
+    },
+    "hook": {
+      "en": "Your two lungs are not the same size."
+    }
+  },
+  {
+    "id": "the-colosseum",
+    "category": "History",
+    "title": {
+      "en": "the Colosseum"
+    },
+    "keywords": [
+      "colosseum rome",
+      "roman colosseum",
+      "rome ancient ruins",
+      "roman amphitheater"
+    ],
+    "hashtags": {
+      "en": "#colosseum #rome #ancientrome #history"
+    },
+    "facts": {
+      "en": [
+        "The Colosseum in Rome opened in the year eighty after Christ, with a hundred days of games, according to ancient writers. It could hold roughly fifty thousand spectators, and it was built in only about ten years.",
+        "Its real name is the Flavian Amphitheatre. The nickname Colosseum may come from a giant statue of Emperor Nero, called the Colossus, that stood nearby, rather than from the size of the building.",
+        "The Colosseum had a giant retractable awning, called the velarium, to shade the spectators from the sun. Sailors from the Roman navy were brought in to handle the ropes and sails, because they were skilled with rigging.",
+        "The Colosseum had about eighty arched entrances, most of them numbered, and ticket holders were guided to their seats by number. This clever design let a huge crowd find their places and leave quickly."
+      ]
+    },
+    "hook": {
+      "en": "The Colosseum once had a giant retractable awning."
+    }
+  },
+  {
+    "id": "astronauts",
+    "category": "Space",
+    "title": {
+      "en": "astronauts"
+    },
+    "keywords": [
+      "astronaut spacewalk",
+      "astronaut in space",
+      "astronaut training",
+      "space shuttle astronaut"
+    ],
+    "hashtags": {
+      "en": "#astronauts #space #nasa #spacefacts"
+    },
+    "facts": {
+      "en": [
+        "Astronauts on the International Space Station exercise for about two hours every day on a treadmill, a bike, and a weight machine. Without it, they would quickly lose muscle and bone in weightlessness.",
+        "In space, tears do not fall down. Without gravity, they gather into a watery ball that sticks to the eye, so an astronaut who cries has to wipe the tears away with a cloth.",
+        "Astronauts get taller when they are in space. With no gravity squeezing the spine, it stretches, and astronauts can grow about two to five centimeters. They shrink back to normal height within a few months of returning home.",
+        "Astronauts cannot burp normally in space. Without gravity, gas and liquid do not separate in the stomach, so a burp can bring up liquid too, which is why fizzy drinks are not usually served on spaceflights."
+      ]
+    },
+    "hook": {
+      "en": "Astronauts get taller when they are in space."
+    }
+  },
+  {
+    "id": "onions",
+    "category": "Food",
+    "title": {
+      "en": "onions"
+    },
+    "keywords": [
+      "onion cutting kitchen",
+      "onions vegetable",
+      "red onion",
+      "chopping onions"
+    ],
+    "hashtags": {
+      "en": "#onions #vegetables #food #foodscience"
+    },
+    "facts": {
+      "en": [
+        "When you cut an onion, damaged cells mix chemicals that were stored apart. An enzyme turns them into a sulfur gas that irritates your eyes, so your tear glands make tears to wash it away.",
+        "Onions are layers of leaves that store energy, not roots. They have been farmed for more than five thousand years, and ancient Egyptians held onions in such high regard that they placed them in tombs.",
+        "Scientists in Japan found the enzyme that makes the onion's tear gas in two thousand two. Later, researchers made onions with much less of it, creating varieties that are far gentler on the eyes.",
+        "A cold onion is gentler on your eyes. Chilling an onion slows down the enzyme reactions, so less gas escapes. Cutting under running water, or using a very sharp knife that breaks fewer cells, also helps."
+      ]
+    },
+    "hook": {
+      "en": "Scientists have made onions that don't make you cry."
+    }
+  },
+  {
+    "id": "cars",
+    "category": "Inventions",
+    "title": {
+      "en": "cars"
+    },
+    "keywords": [
+      "classic car vintage",
+      "old car driving",
+      "car engine",
+      "vintage automobile"
+    ],
+    "hashtags": {
+      "en": "#cars #automobile #inventions #history"
+    },
+    "facts": {
+      "en": [
+        "Karl Benz received a patent for his Motorwagen, the first practical gasoline powered car, in January eighteen eighty six. It had three wheels and an engine producing less than one horsepower, so it was slower than a galloping horse.",
+        "The Ford Model T, launched in nineteen oh eight, was far cheaper than rival cars. Ford's moving assembly line cut the time to build one from over twelve hours to about ninety three minutes, and over fifteen million were sold.",
+        "The first long car trip was made by a woman. In eighteen eighty eight, Bertha Benz drove her husband's car one hundred six kilometers to see her mother, secretly. She bought fuel at pharmacies and added leather to the brakes.",
+        "In eighteen sixty five, Britain's Red Flag Act limited steam road vehicles to two miles an hour in towns, and required a person to walk ahead of each vehicle carrying a red flag, to warn everyone."
+      ]
+    },
+    "hook": {
+      "en": "The first long car trip was made by a woman."
+    }
+  },
+  {
+    "id": "tigers",
+    "category": "Animals",
+    "title": {
+      "en": "tigers"
+    },
+    "keywords": [
+      "tiger jungle",
+      "bengal tiger",
+      "tiger walking",
+      "tiger forest"
+    ],
+    "hashtags": {
+      "en": "#tiger #bigcats #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Tigers are the largest cats in the world. A big male Siberian tiger can weigh over two hundred kilograms and measure more than three meters long, including its tail. Their size lets them hunt deer and even wild boar.",
+        "Unlike most cats, tigers like water. They are strong swimmers and often cool off in rivers and lakes. In the Sundarbans forest of India and Bangladesh, tigers swim between islands and even hunt in the water.",
+        "A tiger's stripes go all the way to the skin. If you shaved a tiger, you would see the same stripe pattern on its skin, and just like human fingerprints, no two tigers have exactly the same stripes.",
+        "A tiger's roar can be heard from up to about three kilometers away. Tigers do not purr like pet cats, but they make a soft puffing sound, called chuffing, as a friendly greeting."
+      ]
+    },
+    "hook": {
+      "en": "A tiger's stripes go all the way to the skin."
+    }
+  },
+  {
+    "id": "ferns",
+    "category": "Plants",
+    "title": {
+      "en": "ferns"
+    },
+    "keywords": [
+      "fern leaves forest",
+      "fern forest green",
+      "fern fronds",
+      "green ferns"
+    ],
+    "hashtags": {
+      "en": "#ferns #plants #nature #botany"
+    },
+    "facts": {
+      "en": [
+        "Ferns do not have flowers or seeds. They reproduce with tiny spores, often seen as brown dots on the underside of the leaves. A single fern leaf can release millions of spores.",
+        "Young fern leaves are curled into a tight spiral called a fiddlehead, which slowly uncurls as it grows. Some fiddleheads are eaten as vegetables, though they must be cooked, because some can make people sick when raw.",
+        "Ferns are older than the dinosaurs. Fossils show ferns growing more than three hundred sixty million years ago, and tree sized ferns were among the plants in ancient swamp forests that were buried and slowly turned into coal.",
+        "Some ferns clean up soil. The Chinese brake fern absorbs arsenic from the ground through its roots and stores it in its leaves, so scientists study it as a way to clean up polluted land."
+      ]
+    },
+    "hook": {
+      "en": "Ferns are older than the dinosaurs."
+    }
+  },
+  {
+    "id": "the-coldest-places-on-earth",
+    "category": "Records",
+    "title": {
+      "en": "the coldest places on Earth"
+    },
+    "keywords": [
+      "antarctica ice",
+      "frozen siberia winter",
+      "snow blizzard",
+      "arctic ice landscape"
+    ],
+    "hashtags": {
+      "en": "#coldestplaces #antarctica #siberia #earthfacts"
+    },
+    "facts": {
+      "en": [
+        "The coldest air temperature ever measured at ground level is minus eighty nine point two degrees Celsius, recorded at Vostok Station in Antarctica in July nineteen eighty three. At that cold, metal becomes brittle and engines refuse to start.",
+        "Satellites may have seen even colder. Data from the high ice ridge of East Antarctica showed surface temperatures of around minus ninety three degrees Celsius, though these were measured from space, so they are not official air temperature records.",
+        "People live where it gets colder than minus sixty. In Oymyakon, a village in Siberia, a temperature of minus sixty seven point seven degrees Celsius was recorded in nineteen thirty three, and around five hundred people live there all year.",
+        "Extremely cold air holds very little moisture, so the coldest places are also very dry. Parts of Antarctica, called the Dry Valleys, have almost no snow or rain, and scientists test Mars equipment there."
+      ]
+    },
+    "hook": {
+      "en": "People live where it gets colder than minus sixty."
+    }
+  },
+  {
+    "id": "the-languages-of-the-world",
+    "category": "Words",
+    "title": {
+      "en": "the languages of the world"
+    },
+    "keywords": [
+      "world map globe",
+      "people talking",
+      "papua new guinea village",
+      "old books languages"
+    ],
+    "hashtags": {
+      "en": "#languages #linguistics #world #culture"
+    },
+    "facts": {
+      "en": [
+        "Linguists count about seven thousand languages in the world today. Yet just twenty three of them, including English, Mandarin, and Spanish, are spoken by more than half of all the people on Earth.",
+        "Ethnologue, a language database, lists about four in every ten languages as endangered. Many may disappear within a few generations, as children grow up speaking larger languages instead of the one their grandparents spoke.",
+        "One country has more than eight hundred languages. Papua New Guinea has roughly eight hundred forty, in a country of around ten million people, because mountains, jungles, and rivers kept communities apart for thousands of years.",
+        "The Rotokas language of Papua New Guinea has one of the smallest alphabets in the world, with just twelve letters. At the other extreme, Khmer, spoken in Cambodia, is often said to have seventy four letters."
+      ]
+    },
+    "hook": {
+      "en": "One country has more than eight hundred languages."
+    }
+  },
+  {
+    "id": "pompeii",
+    "category": "History",
+    "title": {
+      "en": "Pompeii"
+    },
+    "keywords": [
+      "pompeii ruins",
+      "mount vesuvius",
+      "ancient roman ruins",
+      "roman street ruins"
+    ],
+    "hashtags": {
+      "en": "#pompeii #ancientrome #vesuvius #history"
+    },
+    "facts": {
+      "en": [
+        "Mount Vesuvius erupted in the year seventy nine after Christ, burying the Roman city of Pompeii under about four to six meters of ash and pumice. The main eruption lasted around two days.",
+        "The ash preserved the city amazingly well. Archaeologists have found loaves of bread in an oven, wall paintings, written messages, and shops with their goods still in place, giving a rare snapshot of Roman daily life.",
+        "Pompeii had fast food counters. Archaeologists have found about one hundred fifty street counters called thermopolia, with large pots set into the counter that served hot food and drinks to busy townspeople.",
+        "The walls of Pompeii are covered in graffiti, scratched or painted by ordinary people. Thousands of messages survive, including election slogans, love notes, jokes, insults, and complaints, giving us the voices of everyday Romans."
+      ]
+    },
+    "hook": {
+      "en": "Pompeii had fast food restaurants two thousand years ago."
+    }
+  },
+  {
+    "id": "the-intestines",
+    "category": "Human body",
+    "title": {
+      "en": "the intestines"
+    },
+    "keywords": [
+      "digestive system anatomy",
+      "human body anatomy",
+      "healthy food vegetables",
+      "microscope cells"
+    ],
+    "hashtags": {
+      "en": "#intestines #digestion #humanbody #health"
+    },
+    "facts": {
+      "en": [
+        "The small intestine is about six meters long in an adult, measured after death when the muscles relax. In a living person it is shorter. Its inner wall is covered in tiny fingers called villi.",
+        "The villi and tiny folds greatly increase the surface of the small intestine, which helps you absorb nutrients. Scientists estimate the absorbing surface is roughly thirty square meters, about the size of a small room.",
+        "Your intestines have a mini brain of their own. The enteric nervous system, a web of hundreds of millions of nerve cells in the gut wall, can control digestion by itself, though it also talks to your brain.",
+        "Food takes a long trip. It takes a few hours to leave the stomach and small intestine, then one to two days or more in the large intestine, so the whole trip is commonly one to three days."
+      ]
+    },
+    "hook": {
+      "en": "Your intestines have a mini brain of their own."
+    }
+  },
+  {
+    "id": "the-arctic",
+    "category": "Places",
+    "title": {
+      "en": "the Arctic"
+    },
+    "keywords": [
+      "arctic ice sheet",
+      "arctic sea ice",
+      "iceberg arctic ocean",
+      "polar ice landscape"
+    ],
+    "hashtags": {
+      "en": "#arctic #northpole #climate #earthfacts"
+    },
+    "facts": {
+      "en": [
+        "The Arctic is warming about three to four times faster than the global average, a pattern called Arctic amplification. As bright sea ice melts, dark ocean water absorbs more of the sun's heat, which speeds up warming further.",
+        "North of the Arctic Circle, the sun stays up for at least one day in summer, and stays down for at least one day in winter. At the North Pole, there are six months of daylight and six of dark.",
+        "The North Pole has no land under it. It sits on floating sea ice in the middle of the Arctic Ocean, where the water is about four thousand meters deep, so there is no ground there, only drifting ice.",
+        "About four million people live in the Arctic region, including Indigenous peoples such as the Inuit, the Sami, and the Nenets, who have lived there for thousands of years and have learned to thrive in extreme cold."
+      ]
+    },
+    "hook": {
+      "en": "The North Pole has no land under it."
+    }
+  },
+  {
+    "id": "plastic",
+    "category": "Science",
+    "title": {
+      "en": "plastic"
+    },
+    "keywords": [
+      "plastic bottles recycling",
+      "plastic waste",
+      "plastic pollution ocean",
+      "recycling plant plastic"
+    ],
+    "hashtags": {
+      "en": "#plastic #recycling #environment #science"
+    },
+    "facts": {
+      "en": [
+        "Bakelite, invented by chemist Leo Baekeland in nineteen oh seven, is often called the first fully synthetic plastic, made without any natural molecules. It was used for telephones and radios because it did not melt or burn easily.",
+        "Plastic production has grown from about two million tonnes in nineteen fifty to over four hundred million tonnes a year today. Scientists estimate that most plastic ever made has become waste, and less than one tenth has been recycled.",
+        "Scientists found bacteria that eat plastic. In two thousand sixteen, researchers in Japan reported a bacterium, found at a bottle recycling site, that can slowly break down the plastic used in drink bottles, though it works slowly.",
+        "Tiny pieces called microplastics are now found nearly everywhere, from the deepest ocean trenches to the slopes of Mount Everest, and even in rain and drinking water. Scientists are still studying what this means for health."
+      ]
+    },
+    "hook": {
+      "en": "Scientists found bacteria that eat plastic."
+    }
+  },
+  {
+    "id": "kelp-forests",
+    "category": "Ocean",
+    "title": {
+      "en": "kelp forests"
+    },
+    "keywords": [
+      "kelp forest underwater",
+      "giant kelp ocean",
+      "kelp sea otter",
+      "underwater kelp fish"
+    ],
+    "hashtags": {
+      "en": "#kelp #kelpforest #ocean #marinelife"
+    },
+    "facts": {
+      "en": [
+        "Kelp is not a plant but a large brown alga. It has a holdfast that grips rocks, and gas filled bladders that lift its blades toward the sunlight. Giant kelp can reach more than forty meters in length.",
+        "Kelp forests are home to thousands of species, from sea otters to fish, sea urchins, and sea stars. They grow in cool, nutrient rich coastal waters, such as those off California, Chile, and South Africa.",
+        "Giant kelp can grow over half a meter in a single day, making it one of the fastest growing organisms on Earth. In good conditions it can add as much as sixty centimeters daily.",
+        "Sea otters protect kelp forests. They eat sea urchins, which graze on kelp. Where otters were hunted out, urchins multiplied and wiped out the kelp, leaving bare seabed. Where otters returned, the kelp often recovered."
+      ]
+    },
+    "hook": {
+      "en": "Giant kelp can grow over half a meter daily."
+    }
+  },
+  {
+    "id": "lions",
+    "category": "Animals",
+    "title": {
+      "en": "lions"
+    },
+    "keywords": [
+      "lion savanna",
+      "lion pride",
+      "male lion mane",
+      "lion africa"
+    ],
+    "hashtags": {
+      "en": "#lion #bigcats #africa #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Lions are the only truly social big cats. They live in groups called prides, usually with several related females, their cubs, and a small number of adult males, and the females often hunt together.",
+        "Lion cubs are born with spots that usually fade over their first months. A newborn cub is blind for about its first week and weighs only around one and a half kilograms.",
+        "A lion's roar can be heard up to eight kilometers away. Lions roar to mark their territory and to call the rest of the pride, usually at night, and a roaring chorus from several lions can last for several minutes.",
+        "Lions rest or sleep for up to twenty hours a day to save energy. The lionesses do most of the hunting, and only about one hunt in four ends in success, so patience matters."
+      ]
+    },
+    "hook": {
+      "en": "A lion's roar can travel eight kilometers."
+    }
+  },
+  {
+    "id": "space-suits",
+    "category": "Space",
+    "title": {
+      "en": "space suits"
+    },
+    "keywords": [
+      "astronaut spacewalk",
+      "space suit helmet",
+      "astronaut in space",
+      "spacewalk earth"
+    ],
+    "hashtags": {
+      "en": "#spacesuit #astronaut #nasa #space"
+    },
+    "facts": {
+      "en": [
+        "A space suit protects an astronaut from temperatures that swing from about one hundred twenty degrees Celsius in sunlight to minus one hundred fifty in shadow, from tiny space dust faster than bullets, and from the lack of air pressure.",
+        "The American spacewalk suit has about fourteen layers, including a cooling garment with thin tubes that carry cool water around the body. This is vital, because the suit traps heat and a working astronaut would otherwise overheat.",
+        "Astronauts wear a special diaper, called a Maximum Absorbency Garment, under their suits during long jobs like spacewalks, which can last more than six hours. There is simply no way to use a toilet while wearing the suit.",
+        "The Maximum Absorbency Garment is one of the first things astronauts put on before a spacewalk. Over it goes a cooling garment, then the pressure suit layers, and finally the hard torso and helmet, which takes a long while."
+      ]
+    },
+    "hook": {
+      "en": "Astronauts wear special diapers under their space suits."
+    }
+  },
+  {
+    "id": "fear",
+    "category": "Psychology",
+    "title": {
+      "en": "fear"
+    },
+    "keywords": [
+      "scared person dark",
+      "fear horror night",
+      "brain scan",
+      "dark forest night"
+    ],
+    "hashtags": {
+      "en": "#fear #psychology #brain #humanbody"
+    },
+    "facts": {
+      "en": [
+        "Fear starts in the amygdala, an almond shaped part of the brain. When it senses a threat, it triggers the release of adrenaline, making your heart race, your breathing quicken, and your muscles get ready to fight or run.",
+        "Fear can give you tunnel vision. Under strong stress, your pupils widen and your attention locks onto the threat. Time can also seem to slow down, but experiments suggest that is a trick of memory, not faster perception.",
+        "Your body reacts to danger before you notice it. Signals from your eyes can reach the amygdala by a fast shortcut in a fraction of a second, so your body reacts before your thinking brain works out what you saw.",
+        "Some people feel almost no fear. A woman known only by her initials, who has damage to her amygdala, did not feel fear when handling snakes or spiders or watching scary films, although she still felt other emotions."
+      ]
+    },
+    "hook": {
+      "en": "Your body reacts to danger before you notice it."
+    }
+  },
+  {
+    "id": "cheetahs",
+    "category": "Animals",
+    "title": {
+      "en": "cheetahs"
+    },
+    "keywords": [
+      "cheetah running",
+      "cheetah savanna",
+      "cheetah cub",
+      "cheetah africa"
+    ],
+    "hashtags": {
+      "en": "#cheetah #bigcats #africa #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "The cheetah is the fastest land animal, reaching about one hundred ten kilometers an hour in short sprints. A chase usually lasts under a minute, because the cheetah quickly overheats and runs out of energy.",
+        "A cheetah's body is built for speed: a flexible spine, a small head, long thin legs, and a long tail used for steering. Its claws stay partly out like running spikes, giving extra grip, unlike most other cats.",
+        "Cheetahs make sounds like chirping birds. They cannot roar like lions, but they can purr, and a mother cheetah calls her cubs with a high pitched chirp that sounds more like a bird than a big cat.",
+        "Cheetahs have very little genetic variety. Scientists think their ancestors went through a population crash about ten thousand years ago, which may leave them more vulnerable to disease. Many cubs also die young in the wild."
+      ]
+    },
+    "hook": {
+      "en": "Cheetahs make sounds like chirping birds."
+    }
+  },
+  {
+    "id": "garlic",
+    "category": "Food",
+    "title": {
+      "en": "garlic"
+    },
+    "keywords": [
+      "garlic cloves",
+      "garlic bulb kitchen",
+      "garlic cooking",
+      "fresh garlic"
+    ],
+    "hashtags": {
+      "en": "#garlic #food #cooking #foodscience"
+    },
+    "facts": {
+      "en": [
+        "Garlic has been used for more than five thousand years. Garlic cloves were found in the tomb of Tutankhamun, and the Greek writer Herodotus described garlic being eaten by the workers who built the great pyramids.",
+        "A garlic bulb is made of cloves, and each clove is a separate bud that can grow into a whole new plant. Most garlic is planted in autumn and harvested the following summer.",
+        "Garlic breath comes from your lungs, not just your mouth. A compound called allyl methyl sulfide enters your blood during digestion and is slowly breathed out, so brushing your teeth helps only a little, and the smell can last hours.",
+        "Crushing garlic makes a chemical called allicin, the main source of its sharp smell and taste, which scientists think works as a defense against pests. Letting crushed garlic rest for a few minutes before cooking helps keep more of it."
+      ]
+    },
+    "hook": {
+      "en": "Garlic breath comes from your lungs, not your mouth."
+    }
+  },
+  {
+    "id": "trains",
+    "category": "Inventions",
+    "title": {
+      "en": "trains"
+    },
+    "keywords": [
+      "bullet train japan",
+      "high speed train",
+      "train railway",
+      "steam locomotive"
+    ],
+    "hashtags": {
+      "en": "#trains #railway #shinkansen #inventions"
+    },
+    "facts": {
+      "en": [
+        "The first steam locomotive to pull a load on rails ran in Wales in eighteen oh four, built by Richard Trevithick. It hauled ten tonnes of iron and seventy men along nine miles of track.",
+        "The Stockton and Darlington Railway opened in England in eighteen twenty five, using steam locomotives to haul goods and passengers. Within a few decades, railways spread across the world and shrank travel times from days to hours.",
+        "Japan's bullet trains are late by seconds, not minutes. The Tokaido Shinkansen's average delay is usually around a minute or less, even with weather, and since opening in nineteen sixty four it has had no passenger deaths from collisions or derailments.",
+        "The fastest train ever recorded was a Japanese maglev that reached six hundred three kilometers an hour on a test track in two thousand fifteen. Maglev trains float above the track using magnets, so there is no friction from wheels."
+      ]
+    },
+    "hook": {
+      "en": "Japan's bullet trains are late by seconds, not minutes."
+    }
+  },
+  {
+    "id": "the-black-death",
+    "category": "History",
+    "title": {
+      "en": "the Black Death"
+    },
+    "keywords": [
+      "medieval town",
+      "medieval europe",
+      "plague doctor",
+      "old medieval city"
+    ],
+    "hashtags": {
+      "en": "#blackdeath #plague #medievalhistory #history"
+    },
+    "facts": {
+      "en": [
+        "The Black Death reached Europe in thirteen forty seven, probably arriving by ship from the Black Sea region. In about five years it killed tens of millions of people, perhaps a third or more of Europe's population.",
+        "It was caused by the bacterium Yersinia pestis, which usually spreads through fleas living on rodents. Researchers recovered its DNA from medieval plague graves in London, confirming the cause in two thousand eleven.",
+        "The word quarantine comes from the plague years. In thirteen seventy seven, the port of Ragusa, now Dubrovnik, held arriving ships for thirty days, later raised to forty days. The Italian word for forty, quaranta, gave us the word quarantine.",
+        "Some historians say the plague changed society. With so many workers dead, survivors in much of Europe could demand better pay, which weakened the old system in which peasants were tied to the land."
+      ]
+    },
+    "hook": {
+      "en": "The word quarantine comes from the plague years."
+    }
+  },
+  {
+    "id": "gut-bacteria",
+    "category": "Human body",
+    "title": {
+      "en": "gut bacteria"
+    },
+    "keywords": [
+      "gut health food",
+      "probiotic yogurt",
+      "bacteria microscope",
+      "digestive health"
+    ],
+    "hashtags": {
+      "en": "#gutbacteria #microbiome #health #science"
+    },
+    "facts": {
+      "en": [
+        "Your gut is home to trillions of microbes, mostly bacteria, together called the gut microbiome. One well known estimate says your body has roughly as many bacterial cells as human cells, around thirty to forty trillion of each.",
+        "Gut bacteria help digest fiber that your own body cannot break down, producing chemicals that feed the cells lining your colon. They also make some vitamins, such as vitamin K, which helps your blood to clot.",
+        "Most of your serotonin, a chemical linked to mood, is made in your gut lining, where gut bacteria can influence it. It does not cross into the brain, but it helps control how your intestines move.",
+        "Newborns get their first gut bacteria from their mother during birth and from breast milk. Researchers think these early microbes help train the immune system, and each person ends up with a unique mix of microbes."
+      ]
+    },
+    "hook": {
+      "en": "Most of your serotonin is made in your gut."
+    }
+  },
+  {
+    "id": "iceland",
+    "category": "Places",
+    "title": {
+      "en": "Iceland"
+    },
+    "keywords": [
+      "iceland waterfall",
+      "iceland landscape",
+      "iceland geyser",
+      "iceland glacier"
+    ],
+    "hashtags": {
+      "en": "#iceland #nordic #travel #places"
+    },
+    "facts": {
+      "en": [
+        "Iceland sits on the Mid Atlantic Ridge, where the North American and Eurasian plates are pulling apart. At Thingvellir you can swim or dive in the Silfra fissure, in a gap between the two plates.",
+        "Almost all of Iceland's electricity and heating comes from renewable sources, mostly hydropower and geothermal heat from underground. Many homes are heated by hot water piped from natural hot springs, and swimming pools stay warm all winter.",
+        "Iceland has one of the world's oldest parliaments. The Althing was founded in the year nine hundred thirty at Thingvellir, where chiefs met outdoors to make laws, and it still exists today, though it was suspended for a period.",
+        "Most Icelanders do not have family names. Instead, a person's last name is their father's or mother's first name plus son or dottir, so a woman named Anna whose father is Jon would be Anna Jonsdottir."
+      ]
+    },
+    "hook": {
+      "en": "Iceland has one of the world's oldest parliaments."
+    }
+  },
+  {
+    "id": "iron",
+    "category": "Science",
+    "title": {
+      "en": "iron"
+    },
+    "keywords": [
+      "iron metal steel",
+      "molten iron foundry",
+      "rusty iron",
+      "steel factory"
+    ],
+    "hashtags": {
+      "en": "#iron #elements #science #chemistry"
+    },
+    "facts": {
+      "en": [
+        "Iron is the most common element on Earth by mass, mostly because it makes up much of the planet's core. The solid inner core is mainly iron and nickel, and it is about as hot as the Sun's surface.",
+        "Your blood is red because of iron. Hemoglobin in your red blood cells uses iron to carry oxygen around the body, and an adult has only a few grams of iron in total.",
+        "Every bit of iron was made inside a star. Massive stars fuse lighter elements into heavier ones, and iron is where that stops, because fusing it takes in energy instead of releasing it. Much was then blasted into space.",
+        "The Iron Pillar of Delhi, more than fifteen hundred years old, has hardly rusted. Scientists think its phosphorus rich iron and a thin protective layer that formed on the surface helped it survive centuries of weather."
+      ]
+    },
+    "hook": {
+      "en": "Every bit of iron was made inside a star."
+    }
+  },
+  {
+    "id": "rockets",
+    "category": "Space",
+    "title": {
+      "en": "rockets"
+    },
+    "keywords": [
+      "rocket launch",
+      "rocket liftoff",
+      "space rocket",
+      "rocket engine flames"
+    ],
+    "hashtags": {
+      "en": "#rockets #spacex #space #engineering"
+    },
+    "facts": {
+      "en": [
+        "Rockets were first used in China, where gunpowder powered fire arrows by the thirteenth century. Chinese rockets were used in battle, and the idea spread through Asia and Europe over the following centuries.",
+        "Robert Goddard launched the first liquid fueled rocket on March sixteenth, nineteen twenty six, in Massachusetts. It flew for only about two and a half seconds and rose about twelve meters, but it proved the idea worked.",
+        "Most of a rocket's weight is just fuel. On a typical launch, roughly nine tenths of the rocket's mass at liftoff is propellant, while the payload is tiny, which is why rockets are built in stages that fall away.",
+        "The Saturn V rocket that sent astronauts to the Moon stood one hundred ten meters tall, taller than the Statue of Liberty with its pedestal. Its first stage engines burned more than twelve tonnes of propellant every second."
+      ]
+    },
+    "hook": {
+      "en": "Most of a rocket's weight is just fuel."
+    }
+  },
+  {
+    "id": "wolves",
+    "category": "Animals",
+    "title": {
+      "en": "wolves"
+    },
+    "keywords": [
+      "wolf forest",
+      "gray wolf",
+      "wolf snow",
+      "wolf pack"
+    ],
+    "hashtags": {
+      "en": "#wolf #wolves #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Wolves can howl to communicate across long distances, as far as ten kilometers in open country. Each wolf has a slightly different howl, and a pack can sound larger than it really is by howling together.",
+        "A wolf's bite is strong enough to crush bones, and a wolf can eat up to nine kilograms of meat in one meal. After a big meal, a wolf may then go for days without food.",
+        "A wolf pack is usually just one family. It is typically a breeding pair and their young from the past few years, not rivals. Researcher David Mech showed the fighting alpha wolf idea came from studies of captive wolves.",
+        "Wolves travel far. Young wolves leave their pack to find mates and territory, and some go more than one thousand kilometers. In two thousand eleven, a young wolf became the first wild wolf seen in California in nearly ninety years."
+      ]
+    },
+    "hook": {
+      "en": "A wolf pack is usually just one family."
+    }
+  },
+  {
+    "id": "shipwrecks",
+    "category": "Ocean",
+    "title": {
+      "en": "shipwrecks"
+    },
+    "keywords": [
+      "shipwreck underwater",
+      "sunken ship",
+      "old ship wreck",
+      "diver shipwreck"
+    ],
+    "hashtags": {
+      "en": "#shipwrecks #ocean #maritime #history"
+    },
+    "facts": {
+      "en": [
+        "The Vasa, a Swedish warship, sank in sixteen twenty eight on its first voyage, after sailing only about a kilometer. It was raised in nineteen sixty one, and it now sits in a museum in Stockholm, almost completely intact.",
+        "Wooden shipwrecks last much longer in the Baltic Sea than in most oceans. Its water is low in salt, so it has few shipworms, which are clams that eat wood and can destroy a wreck within years in warmer seas.",
+        "Millions of shipwrecks lie hidden on the seafloor. UNESCO estimates that around three million wrecks are scattered across the world's oceans, and only a tiny fraction have ever been found, let alone explored by divers or robots.",
+        "In nineteen hundred, sponge divers found an ancient Greek shipwreck near the island of Antikythera. Inside was the Antikythera mechanism, a complex bronze device from about two thousand years ago, often called the first known analog computer."
+      ]
+    },
+    "hook": {
+      "en": "Millions of shipwrecks lie hidden on the seafloor."
+    }
+  },
+  {
+    "id": "algae",
+    "category": "Plants",
+    "title": {
+      "en": "algae"
+    },
+    "keywords": [
+      "algae green water",
+      "phytoplankton ocean",
+      "seaweed ocean",
+      "algae bloom"
+    ],
+    "hashtags": {
+      "en": "#algae #oxygen #ocean #science"
+    },
+    "facts": {
+      "en": [
+        "Algae are not true plants. They include everything from single celled plankton to giant kelp, but they have no real roots, stems, or leaves. They live mostly in water and use sunlight to make their food.",
+        "Some algae blooms are so big they can be seen from space. In places like Lake Erie and the Baltic Sea, satellites capture swirls of green, and some blooms release toxins that harm fish, animals, and people.",
+        "Tiny algae make much of the oxygen you breathe. Scientists estimate that ocean plankton, mostly microscopic algae and bacteria, produce roughly half of the oxygen in the atmosphere, so about every second breath you take comes from the sea.",
+        "Some algae live on snow. A red algae called Chlamydomonas nivalis turns mountain and polar snow pink, creating what is called watermelon snow, which absorbs more sunlight than white snow and so melts faster."
+      ]
+    },
+    "hook": {
+      "en": "Tiny algae make much of the oxygen you breathe."
+    }
+  },
+  {
+    "id": "the-middle-ages",
+    "category": "History",
+    "title": {
+      "en": "the Middle Ages"
+    },
+    "keywords": [
+      "medieval castle",
+      "medieval knight",
+      "old castle europe",
+      "medieval village"
+    ],
+    "hashtags": {
+      "en": "#middleages #medieval #history #europe"
+    },
+    "facts": {
+      "en": [
+        "The Middle Ages lasted about a thousand years in Europe, from the fall of the western Roman Empire in the year four hundred seventy six to roughly fifteen hundred. They were far from a dark age of no progress.",
+        "The University of Bologna, founded in the year ten eighty eight, is considered the oldest university in the world still operating. Medieval universities taught law, medicine, and philosophy to students who often arrived from other countries.",
+        "Eyeglasses were invented in the Middle Ages. The first wearable glasses appeared in Italy around twelve eighty six, with convex glass lenses that helped monks and scholars keep reading as their eyesight weakened with age.",
+        "Mechanical clocks appeared in European towers around the year thirteen hundred. Early ones often had no face at all and simply struck a bell to mark the hours, which helped towns organize work and prayer."
+      ]
+    },
+    "hook": {
+      "en": "Eyeglasses were invented in the Middle Ages."
+    }
+  },
+  {
+    "id": "foxes",
+    "category": "Animals",
+    "title": {
+      "en": "foxes"
+    },
+    "keywords": [
+      "red fox forest",
+      "fox in snow",
+      "fox wildlife",
+      "fox hunting"
+    ],
+    "hashtags": {
+      "en": "#fox #foxes #wildlife #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Foxes have vertical pupils like cats, which help them see well at dusk and in low light. They are most active at night and during twilight, when many of their prey animals are also on the move.",
+        "The red fox is the most widespread wild carnivore, found across North America, Europe, Asia, and parts of North Africa. It was also introduced to Australia, where it became a serious problem for native animals.",
+        "Foxes may use Earth's magnetic field to hunt. A study of red foxes found they pounced on hidden mice most successfully when facing roughly north east, and scientists think the foxes may use the magnetic field to judge distance.",
+        "Foxes make many different sounds. One is a scream that sounds like a person in distress, often heard at night in winter during the mating season, which makes some people think someone is in trouble."
+      ]
+    },
+    "hook": {
+      "en": "Foxes may use Earth's magnetic field to hunt."
+    }
+  },
+  {
+    "id": "dna",
+    "category": "Human body",
+    "title": {
+      "en": "DNA"
+    },
+    "keywords": [
+      "dna double helix",
+      "dna science laboratory",
+      "genetics laboratory",
+      "microscope laboratory"
+    ],
+    "hashtags": {
+      "en": "#dna #genetics #science #biology"
+    },
+    "facts": {
+      "en": [
+        "DNA stands for deoxyribonucleic acid. It is shaped like a twisted ladder called a double helix, whose steps are built from just four chemical building blocks, and the order they come in is the code of life.",
+        "The Human Genome Project finished in two thousand three after thirteen years, reading about three billion DNA letters. A newer effort filled in the last missing pieces in two thousand twenty two.",
+        "If you stretched out the DNA in a single cell, it would be about two meters long, and you have trillions of cells. Laid end to end, your DNA could reach the Sun and back many times.",
+        "Humans share more than ninety eight percent of our DNA with chimpanzees, our closest living relatives. Tiny differences in the code, and in how genes are switched on, add up to big differences between us."
+      ]
+    },
+    "hook": {
+      "en": "Your DNA could reach the Sun and back."
+    }
+  },
+  {
+    "id": "the-deepest-holes",
+    "category": "Records",
+    "title": {
+      "en": "the deepest holes"
+    },
+    "keywords": [
+      "drilling rig",
+      "oil drilling rig",
+      "earth layers",
+      "underground mine"
+    ],
+    "hashtags": {
+      "en": "#deepestholes #drilling #geology #earthfacts"
+    },
+    "facts": {
+      "en": [
+        "Soviet scientists started drilling the Kola Superdeep Borehole in nineteen seventy, on the Kola Peninsula near the Norwegian border. Their aim was to learn what Earth's crust is really made of, deeper than anyone had looked before.",
+        "Drilling got harder because it was hotter than expected. The temperature at the bottom was about one hundred eighty degrees Celsius, far more than the one hundred predicted, and the rock behaved almost like thick plastic.",
+        "Humans have drilled over twelve kilometers into Earth. The Kola borehole reached twelve thousand two hundred sixty two meters in nineteen eighty nine, deeper than the deepest ocean trench, but the hole is only about twenty three centimeters wide.",
+        "The Kola project ended in nineteen ninety two when money and heat ran out, and the hole was later sealed with a welded steel cap. It remains the deepest artificial point on Earth."
+      ]
+    },
+    "hook": {
+      "en": "Humans have drilled over twelve kilometers into Earth."
+    }
+  },
+  {
+    "id": "latin",
+    "category": "Words",
+    "title": {
+      "en": "Latin"
+    },
+    "keywords": [
+      "ancient rome ruins",
+      "roman statue",
+      "old latin book",
+      "vatican rome"
+    ],
+    "hashtags": {
+      "en": "#latin #languages #ancientrome #linguistics"
+    },
+    "facts": {
+      "en": [
+        "Latin was the language of the Roman Empire, and it gave rise to Italian, French, Spanish, Portuguese, and Romanian. These Romance languages grew from the everyday speech of ordinary people, which slowly changed over centuries.",
+        "A large share of English words, especially longer, more formal ones, come from Latin, either directly or through French. Words like animal, memory, and student all trace back to Latin roots, as do most of the words in this video.",
+        "Latin is not dead, because the Vatican still uses it. Church documents are written in Latin, and the Vatican publishes news in Latin. Scientists also still use Latin for the names of species, such as Homo sapiens for humans.",
+        "The names of our months are Latin. July honors Julius Caesar and August honors Augustus. September, October, November, and December once meant seventh, eighth, ninth, and tenth, from when the Roman year started in March."
+      ]
+    },
+    "hook": {
+      "en": "Latin is not dead, because the Vatican still uses it."
+    }
+  },
+  {
+    "id": "bicycles",
+    "category": "Inventions",
+    "title": {
+      "en": "bicycles"
+    },
+    "keywords": [
+      "bicycle riding",
+      "vintage bicycle",
+      "cyclist road",
+      "bicycle wheel"
+    ],
+    "hashtags": {
+      "en": "#bicycle #cycling #inventions #history"
+    },
+    "facts": {
+      "en": [
+        "Scientists who studied efficiency in the nineteen seventies found that a person on a bicycle uses less energy to travel a given distance than almost any animal or machine, which makes cycling one of the most efficient ways to move.",
+        "The penny farthing, popular in the eighteen seventies, had a huge front wheel because a bigger wheel carried the rider farther with each turn of the pedals. Riders sat very high up, and falls could be dangerous.",
+        "The first bicycle had no pedals at all. In eighteen seventeen, German inventor Karl von Drais built a wooden two wheeled machine that riders pushed along with their feet. Pedals were added in France in the eighteen sixties.",
+        "In eighteen ninety six, women's rights campaigner Susan Anthony said that bicycling had done more to free women than anything else in the world, since it gave them freedom to travel on their own."
+      ]
+    },
+    "hook": {
+      "en": "The first bicycle had no pedals at all."
+    }
+  },
+  {
+    "id": "chili-peppers",
+    "category": "Food",
+    "title": {
+      "en": "chili peppers"
+    },
+    "keywords": [
+      "chili peppers red",
+      "hot peppers",
+      "chili pepper plant",
+      "red chili market"
+    ],
+    "hashtags": {
+      "en": "#chilipepper #spicyfood #food #foodscience"
+    },
+    "facts": {
+      "en": [
+        "The heat in chili peppers comes from capsaicin, which tricks your pain nerves into signaling heat, though the pepper is not actually hot. Your mouth burns because capsaicin activates the same receptor that senses real heat.",
+        "The Scoville scale, invented by pharmacist Wilbur Scoville in nineteen twelve, measures how hot peppers are. A bell pepper scores zero, a jalapeno a few thousand, and the Carolina Reaper averages more than one and a half million.",
+        "Birds cannot feel the heat of chili peppers. Their pain receptor does not respond to capsaicin. That helps the plant, because birds eat the fruit and spread the seeds in their droppings, while mammals tend to chew and destroy seeds.",
+        "Chili peppers come from the Americas, where people ate them for thousands of years. After Columbus, they spread around the world, so the hot dishes of India, Thailand, and China only began using chilies in the fifteen hundreds."
+      ]
+    },
+    "hook": {
+      "en": "Birds cannot feel the heat of chili peppers."
+    }
+  },
+  {
+    "id": "the-hubble-telescope",
+    "category": "Space",
+    "title": {
+      "en": "the Hubble telescope"
+    },
+    "keywords": [
+      "hubble space telescope",
+      "telescope space",
+      "galaxy stars",
+      "nebula space"
+    ],
+    "hashtags": {
+      "en": "#hubble #telescope #space #astronomy"
+    },
+    "facts": {
+      "en": [
+        "The Hubble Space Telescope orbits about five hundred forty kilometers above Earth, circling every ninety five minutes. It was launched on April twenty fourth, nineteen ninety, and it is named after astronomer Edwin Hubble.",
+        "Hubble observations helped scientists measure how fast the universe is expanding, and helped reveal that the expansion is speeding up, a discovery that won the Nobel Prize in physics in two thousand eleven.",
+        "Hubble launched with a flaw that blurred its images. Its main mirror had been ground wrong by about two micrometers, far thinner than a human hair. In nineteen ninety three astronauts installed corrective optics, like giving the telescope eyeglasses.",
+        "Hubble has made over one million observations. Because light takes so long to arrive, its images show galaxies as they were more than thirteen billion years ago, so looking farther away means looking back in time."
+      ]
+    },
+    "hook": {
+      "en": "Hubble launched with a flaw that blurred its images."
+    }
+  },
+  {
+    "id": "greenland",
+    "category": "Places",
+    "title": {
+      "en": "Greenland"
+    },
+    "keywords": [
+      "greenland ice",
+      "greenland glacier",
+      "iceberg arctic",
+      "greenland fjord"
+    ],
+    "hashtags": {
+      "en": "#greenland #arctic #ice #places"
+    },
+    "facts": {
+      "en": [
+        "Greenland is the largest island in the world, about two million square kilometers. About eighty percent of it is covered by ice, and the ice sheet holds enough water to raise global sea level by about seven meters.",
+        "Greenland is a self governing territory of Denmark. Its name in the local language is Kalaallit Nunaat. Most of its roughly fifty six thousand people live on the ice free southwest coast, and the capital is Nuuk.",
+        "Greenland's ice sheet is more than three kilometers thick in places, and its weight presses the land beneath it downward. In the middle, bedrock is pushed below sea level, and as ice melts, the land slowly rebounds upward.",
+        "Vikings settled in Greenland around the year nine hundred eighty five, led by Erik the Red, who named it Greenland, probably to attract settlers. The Norse colonies lasted about four hundred years before disappearing."
+      ]
+    },
+    "hook": {
+      "en": "Greenland's ice sheet is pushing the land downward."
+    }
+  },
+  {
+    "id": "oxygen",
+    "category": "Science",
+    "title": {
+      "en": "oxygen"
+    },
+    "keywords": [
+      "oxygen bubbles",
+      "air breathing nature",
+      "forest sunlight",
+      "blue earth atmosphere"
+    ],
+    "hashtags": {
+      "en": "#oxygen #chemistry #science #elements"
+    },
+    "facts": {
+      "en": [
+        "Oxygen makes up about twenty one percent of the air we breathe, and most of the rest is nitrogen. It is also the most abundant element in Earth's crust, making up around half of its mass, locked in rocks.",
+        "Liquid oxygen is pale blue and is attracted to magnets. Oxygen gas is colorless, but in liquid form it is slightly magnetic, so a stream of it can cling to a strong magnet.",
+        "Oxygen was once a deadly poison to early life. About two and a half billion years ago, bacteria that use sunlight began releasing oxygen into the air, in what scientists call the Great Oxidation Event, and many microbes probably died.",
+        "Oxygen was discovered in the seventeen seventies, found independently by Carl Wilhelm Scheele in Sweden and Joseph Priestley in England, and named by French chemist Antoine Lavoisier, who understood its role in burning."
+      ]
+    },
+    "hook": {
+      "en": "Oxygen was once a deadly poison to early life."
+    }
+  },
+  {
+    "id": "rats",
+    "category": "Animals",
+    "title": {
+      "en": "rats"
+    },
+    "keywords": [
+      "rat close up",
+      "pet rat",
+      "brown rat",
+      "rat laboratory"
+    ],
+    "hashtags": {
+      "en": "#rats #rodents #animals #animalfacts"
+    },
+    "facts": {
+      "en": [
+        "Rats are surprisingly caring. In a famous experiment, rats freed a trapped companion from a small cage, even when they could have eaten a pile of chocolate instead, which suggests they can feel something like empathy.",
+        "Rats may dream. In studies at the Massachusetts Institute of Technology, scientists saw rats replay the pattern of brain activity from a maze they had run, while they slept, suggesting the rats were replaying their day.",
+        "Rats have been trained to sniff out landmines. In Africa, giant pouched rats are light enough not to set off the mines. One rat named Magawa found dozens of mines in Cambodia and won a gold medal for bravery.",
+        "A rat's front teeth never stop growing. Rats must gnaw all the time to wear them down, which is why they chew on wood, plastic, and even soft metals, and why they do it so often."
+      ]
+    },
+    "hook": {
+      "en": "Rats have been trained to sniff out landmines."
+    }
   }
 ]
