@@ -147,13 +147,13 @@
     "avocados",
     "snakes",
     "napoleon",
-    "deja-vu"
+    "deja-vu",
+    "the-nose",
+    "comets",
+    "video-games"
   ],
   "slots": {
     "en": {
-      "2026-12-13 17:00": "giant-squid",
-      "2026-12-13 21:30": "chickens",
-      "2026-12-13 02:00": "tokyo",
       "2026-12-14 17:00": "sound",
       "2026-12-14 21:30": "teeth",
       "2026-12-14 02:00": "pineapples",
@@ -174,34 +174,13 @@
       "2026-12-19 02:00": "avocados",
       "2026-12-20 17:00": "snakes",
       "2026-12-20 21:30": "napoleon",
-      "2026-12-20 02:00": "deja-vu"
+      "2026-12-20 02:00": "deja-vu",
+      "2026-12-21 17:00": "the-nose",
+      "2026-12-21 21:30": "comets",
+      "2026-12-21 02:00": "video-games"
     }
   },
   "posts": [
-    {
-      "id": "6b1c3ddd59494a9dcee39b97",
-      "lang": "en",
-      "topic": "the-word-ok",
-      "title": "the word OK",
-      "when": "2026-12-11T19:35:00",
-      "checked": true
-    },
-    {
-      "id": "6b1c3ffbac2fbf4ef3dcd7cb",
-      "lang": "en",
-      "topic": "neutron-stars",
-      "title": "neutron stars",
-      "when": "2026-12-11T21:43:00",
-      "checked": true
-    },
-    {
-      "id": "6b1c41d153505519e1c46fe4",
-      "lang": "en",
-      "topic": "pigs",
-      "title": "pigs",
-      "when": "2026-12-12T02:25:00",
-      "checked": true
-    },
     {
       "id": "6b1d7c9a3d167edd4313a7d6",
       "lang": "en",
@@ -399,21 +378,45 @@
       "lang": "en",
       "topic": "snakes",
       "title": "snakes",
-      "when": "2026-12-20T17:04:00"
+      "when": "2026-12-20T17:04:00",
+      "checked": true
     },
     {
       "id": "6b278e15348d2ef7aaddb8e3",
       "lang": "en",
       "topic": "napoleon",
       "title": "Napoleon",
-      "when": "2026-12-20T21:20:00"
+      "when": "2026-12-20T21:20:00",
+      "checked": true
     },
     {
       "id": "6b278fe65da138ae7d8387bd",
       "lang": "en",
       "topic": "deja-vu",
       "title": "deja vu",
-      "when": "2026-12-21T02:20:00"
+      "when": "2026-12-21T02:20:00",
+      "checked": true
+    },
+    {
+      "id": "6b288bbf09ebafa25e0a20f3",
+      "lang": "en",
+      "topic": "the-nose",
+      "title": "the nose",
+      "when": "2026-12-21T16:48:00"
+    },
+    {
+      "id": "6b288cde58912b1ad28f3071",
+      "lang": "en",
+      "topic": "comets",
+      "title": "comets",
+      "when": "2026-12-21T21:48:00"
+    },
+    {
+      "id": "6b288df6027a2078b297da7a",
+      "lang": "en",
+      "topic": "video-games",
+      "title": "video games",
+      "when": "2026-12-22T02:10:00"
     }
   ]
 }
