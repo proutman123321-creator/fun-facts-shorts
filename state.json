@@ -150,13 +150,13 @@
     "deja-vu",
     "the-nose",
     "comets",
-    "video-games"
+    "video-games",
+    "crocodiles",
+    "dubai",
+    "colors"
   ],
   "slots": {
     "en": {
-      "2026-12-14 17:00": "sound",
-      "2026-12-14 21:30": "teeth",
-      "2026-12-14 02:00": "pineapples",
       "2026-12-15 17:00": "ninjas",
       "2026-12-15 21:30": "galaxies",
       "2026-12-15 02:00": "ants",
@@ -177,34 +177,13 @@
       "2026-12-20 02:00": "deja-vu",
       "2026-12-21 17:00": "the-nose",
       "2026-12-21 21:30": "comets",
-      "2026-12-21 02:00": "video-games"
+      "2026-12-21 02:00": "video-games",
+      "2026-12-22 17:00": "crocodiles",
+      "2026-12-22 21:30": "dubai",
+      "2026-12-22 02:00": "colors"
     }
   },
   "posts": [
-    {
-      "id": "6b1d7c9a3d167edd4313a7d6",
-      "lang": "en",
-      "topic": "castles",
-      "title": "castles",
-      "when": "2026-12-12T18:12:00",
-      "checked": true
-    },
-    {
-      "id": "6b1d7d9ab468b847b64c6cab",
-      "lang": "en",
-      "topic": "roses",
-      "title": "roses",
-      "when": "2026-12-12T21:12:00",
-      "checked": true
-    },
-    {
-      "id": "6b1d7ea54be2f3d45a5a8f13",
-      "lang": "en",
-      "topic": "the-internet",
-      "title": "the internet",
-      "when": "2026-12-13T02:20:00",
-      "checked": true
-    },
     {
       "id": "6b1ec11502fad7cb67a9904f",
       "lang": "en",
@@ -402,21 +381,45 @@
       "lang": "en",
       "topic": "the-nose",
       "title": "the nose",
-      "when": "2026-12-21T16:48:00"
+      "when": "2026-12-21T16:48:00",
+      "checked": true
     },
     {
       "id": "6b288cde58912b1ad28f3071",
       "lang": "en",
       "topic": "comets",
       "title": "comets",
-      "when": "2026-12-21T21:48:00"
+      "when": "2026-12-21T21:48:00",
+      "checked": true
     },
     {
       "id": "6b288df6027a2078b297da7a",
       "lang": "en",
       "topic": "video-games",
       "title": "video games",
-      "when": "2026-12-22T02:10:00"
+      "when": "2026-12-22T02:10:00",
+      "checked": true
+    },
+    {
+      "id": "6b29dd6615d4690063faa4e7",
+      "lang": "en",
+      "topic": "crocodiles",
+      "title": "crocodiles",
+      "when": "2026-12-22T16:26:00"
+    },
+    {
+      "id": "6b29de7b15d4690063faa805",
+      "lang": "en",
+      "topic": "dubai",
+      "title": "Dubai",
+      "when": "2026-12-22T22:03:00"
+    },
+    {
+      "id": "6b29df8f15d4690063faab69",
+      "lang": "en",
+      "topic": "colors",
+      "title": "colors",
+      "when": "2026-12-23T02:02:00"
     }
   ]
 }
