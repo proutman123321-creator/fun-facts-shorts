@@ -153,13 +153,13 @@
     "video-games",
     "crocodiles",
     "dubai",
-    "colors"
+    "colors",
+    "ocean-currents",
+    "the-aztecs",
+    "venus-flytraps"
   ],
   "slots": {
     "en": {
-      "2026-12-15 17:00": "ninjas",
-      "2026-12-15 21:30": "galaxies",
-      "2026-12-15 02:00": "ants",
       "2026-12-16 17:00": "computers",
       "2026-12-16 21:30": "pirates",
       "2026-12-16 02:00": "spiders",
@@ -180,34 +180,13 @@
       "2026-12-21 02:00": "video-games",
       "2026-12-22 17:00": "crocodiles",
       "2026-12-22 21:30": "dubai",
-      "2026-12-22 02:00": "colors"
+      "2026-12-22 02:00": "colors",
+      "2026-12-23 17:00": "ocean-currents",
+      "2026-12-23 21:30": "the-aztecs",
+      "2026-12-23 02:00": "venus-flytraps"
     }
   },
   "posts": [
-    {
-      "id": "6b1ec11502fad7cb67a9904f",
-      "lang": "en",
-      "topic": "giant-squid",
-      "title": "giant squid",
-      "when": "2026-12-13T17:21:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ec243a69f6f4f1226a5de",
-      "lang": "en",
-      "topic": "chickens",
-      "title": "chickens",
-      "when": "2026-12-13T21:52:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ec3557f665846d70dbe66",
-      "lang": "en",
-      "topic": "tokyo",
-      "title": "Tokyo",
-      "when": "2026-12-14T01:40:00",
-      "checked": true
-    },
     {
       "id": "6b202432fabba5b4c7081e1e",
       "lang": "en",
@@ -405,21 +384,45 @@
       "lang": "en",
       "topic": "crocodiles",
       "title": "crocodiles",
-      "when": "2026-12-22T16:26:00"
+      "when": "2026-12-22T16:26:00",
+      "checked": true
     },
     {
       "id": "6b29de7b15d4690063faa805",
       "lang": "en",
       "topic": "dubai",
       "title": "Dubai",
-      "when": "2026-12-22T22:03:00"
+      "when": "2026-12-22T22:03:00",
+      "checked": true
     },
     {
       "id": "6b29df8f15d4690063faab69",
       "lang": "en",
       "topic": "colors",
       "title": "colors",
-      "when": "2026-12-23T02:02:00"
+      "when": "2026-12-23T02:02:00",
+      "checked": true
+    },
+    {
+      "id": "6b2b2efba7cd0756fd1a669c",
+      "lang": "en",
+      "topic": "ocean-currents",
+      "title": "ocean currents",
+      "when": "2026-12-23T17:09:00"
+    },
+    {
+      "id": "6b2b3008a01eea215f6e3333",
+      "lang": "en",
+      "topic": "the-aztecs",
+      "title": "the Aztecs",
+      "when": "2026-12-23T21:31:00"
+    },
+    {
+      "id": "6b2b311252c9775dfc1e03f6",
+      "lang": "en",
+      "topic": "venus-flytraps",
+      "title": "Venus flytraps",
+      "when": "2026-12-24T02:05:00"
     }
   ]
 }
