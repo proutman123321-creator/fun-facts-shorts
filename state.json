@@ -159,13 +159,13 @@
     "venus-flytraps",
     "frogs",
     "tomatoes",
-    "the-tongue"
+    "the-tongue",
+    "asteroids",
+    "axolotls",
+    "the-burj-khalifa"
   ],
   "slots": {
     "en": {
-      "2026-12-17 17:00": "ears",
-      "2026-12-17 21:30": "rome",
-      "2026-12-17 02:00": "light",
       "2026-12-18 17:00": "tulips",
       "2026-12-18 21:30": "the-milky-way",
       "2026-12-18 02:00": "the-bermuda-triangle",
@@ -186,34 +186,13 @@
       "2026-12-23 02:00": "venus-flytraps",
       "2026-12-24 17:00": "frogs",
       "2026-12-24 21:30": "tomatoes",
-      "2026-12-24 02:00": "the-tongue"
+      "2026-12-24 02:00": "the-tongue",
+      "2026-12-25 17:00": "asteroids",
+      "2026-12-25 21:30": "axolotls",
+      "2026-12-25 02:00": "the-burj-khalifa"
     }
   },
   "posts": [
-    {
-      "id": "6b20a20014be95fac625f108",
-      "lang": "en",
-      "topic": "ninjas",
-      "title": "ninjas",
-      "when": "2026-12-15T16:25:00",
-      "checked": true
-    },
-    {
-      "id": "6b20a31f3c2dfd0c631f0a12",
-      "lang": "en",
-      "topic": "galaxies",
-      "title": "galaxies",
-      "when": "2026-12-15T21:55:00",
-      "checked": true
-    },
-    {
-      "id": "6b20a461a34455d94d1984d6",
-      "lang": "en",
-      "topic": "ants",
-      "title": "ants",
-      "when": "2026-12-16T01:25:00",
-      "checked": true
-    },
     {
       "id": "6b21e0bcb2dd7030df98b756",
       "lang": "en",
@@ -411,21 +390,45 @@
       "lang": "en",
       "topic": "frogs",
       "title": "frogs",
-      "when": "2026-12-24T16:41:00"
+      "when": "2026-12-24T16:41:00",
+      "checked": true
     },
     {
       "id": "6b2c81962fbda080184b7228",
       "lang": "en",
       "topic": "tomatoes",
       "title": "tomatoes",
-      "when": "2026-12-24T21:24:00"
+      "when": "2026-12-24T21:24:00",
+      "checked": true
     },
     {
       "id": "6b2c82cb03bbcd9c8d23c268",
       "lang": "en",
       "topic": "the-tongue",
       "title": "the tongue",
-      "when": "2026-12-25T01:49:00"
+      "when": "2026-12-25T01:49:00",
+      "checked": true
+    },
+    {
+      "id": "6b2dd23665a805ff19e2fa4c",
+      "lang": "en",
+      "topic": "asteroids",
+      "title": "asteroids",
+      "when": "2026-12-25T16:37:00"
+    },
+    {
+      "id": "6b2dd3b482d58c4f2a7e9ae1",
+      "lang": "en",
+      "topic": "axolotls",
+      "title": "axolotls",
+      "when": "2026-12-25T21:34:00"
+    },
+    {
+      "id": "6b2dd50a40625a4342d79ce3",
+      "lang": "en",
+      "topic": "the-burj-khalifa",
+      "title": "the Burj Khalifa",
+      "when": "2026-12-26T01:52:00"
     }
   ]
 }
