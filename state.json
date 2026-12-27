@@ -165,13 +165,13 @@
     "the-burj-khalifa",
     "atoms",
     "the-oldest-animals",
-    "the-longest-words"
+    "the-longest-words",
+    "television",
+    "the-maya",
+    "the-gulf-stream"
   ],
   "slots": {
     "en": {
-      "2026-12-19 17:00": "the-smallest-animals",
-      "2026-12-19 21:30": "palindromes",
-      "2026-12-19 02:00": "avocados",
       "2026-12-20 17:00": "snakes",
       "2026-12-20 21:30": "napoleon",
       "2026-12-20 02:00": "deja-vu",
@@ -192,34 +192,13 @@
       "2026-12-25 02:00": "the-burj-khalifa",
       "2026-12-26 17:00": "atoms",
       "2026-12-26 21:30": "the-oldest-animals",
-      "2026-12-26 02:00": "the-longest-words"
+      "2026-12-26 02:00": "the-longest-words",
+      "2026-12-27 17:00": "television",
+      "2026-12-27 21:30": "the-maya",
+      "2026-12-27 02:00": "the-gulf-stream"
     }
   },
   "posts": [
-    {
-      "id": "6b2345d0b48b018ef6691e4d",
-      "lang": "en",
-      "topic": "ears",
-      "title": "ears",
-      "when": "2026-12-17T17:32:00",
-      "checked": true
-    },
-    {
-      "id": "6b2346e617409493ca4ac90c",
-      "lang": "en",
-      "topic": "rome",
-      "title": "Rome",
-      "when": "2026-12-17T21:09:00",
-      "checked": true
-    },
-    {
-      "id": "6b2347ea66ddd7814c02b916",
-      "lang": "en",
-      "topic": "light",
-      "title": "light",
-      "when": "2026-12-18T02:34:00",
-      "checked": true
-    },
     {
       "id": "6b249760678fe7cdd15c1154",
       "lang": "en",
@@ -417,21 +396,45 @@
       "lang": "en",
       "topic": "atoms",
       "title": "atoms",
-      "when": "2026-12-26T17:17:00"
+      "when": "2026-12-26T17:17:00",
+      "checked": true
     },
     {
       "id": "6b2f7e7d5e51864b90bee179",
       "lang": "en",
       "topic": "the-oldest-animals",
       "title": "the oldest animals",
-      "when": "2026-12-26T21:20:00"
+      "when": "2026-12-26T21:20:00",
+      "checked": true
     },
     {
       "id": "6b2f8021641f40552e80e9eb",
       "lang": "en",
       "topic": "the-longest-words",
       "title": "the longest words",
-      "when": "2026-12-27T01:55:00"
+      "when": "2026-12-27T01:55:00",
+      "checked": true
+    },
+    {
+      "id": "6b3074c1966b668236cb1b63",
+      "lang": "en",
+      "topic": "television",
+      "title": "television",
+      "when": "2026-12-27T17:17:00"
+    },
+    {
+      "id": "6b3075f199cb43c746905037",
+      "lang": "en",
+      "topic": "the-maya",
+      "title": "the Maya",
+      "when": "2026-12-27T21:36:00"
+    },
+    {
+      "id": "6b3076f7459d16acb72486fe",
+      "lang": "en",
+      "topic": "the-gulf-stream",
+      "title": "the Gulf Stream",
+      "when": "2026-12-28T01:53:00"
     }
   ]
 }
