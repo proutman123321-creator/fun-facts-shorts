@@ -168,13 +168,13 @@
     "the-longest-words",
     "television",
     "the-maya",
-    "the-gulf-stream"
+    "the-gulf-stream",
+    "flamingos",
+    "the-stomach",
+    "meteorites"
   ],
   "slots": {
     "en": {
-      "2026-12-20 17:00": "snakes",
-      "2026-12-20 21:30": "napoleon",
-      "2026-12-20 02:00": "deja-vu",
       "2026-12-21 17:00": "the-nose",
       "2026-12-21 21:30": "comets",
       "2026-12-21 02:00": "video-games",
@@ -195,34 +195,13 @@
       "2026-12-26 02:00": "the-longest-words",
       "2026-12-27 17:00": "television",
       "2026-12-27 21:30": "the-maya",
-      "2026-12-27 02:00": "the-gulf-stream"
+      "2026-12-27 02:00": "the-gulf-stream",
+      "2026-12-28 17:00": "flamingos",
+      "2026-12-28 21:30": "the-stomach",
+      "2026-12-28 02:00": "meteorites"
     }
   },
   "posts": [
-    {
-      "id": "6b249760678fe7cdd15c1154",
-      "lang": "en",
-      "topic": "tulips",
-      "title": "tulips",
-      "when": "2026-12-18T16:51:00",
-      "checked": true
-    },
-    {
-      "id": "6b24986e8c710f913dcefed3",
-      "lang": "en",
-      "topic": "the-milky-way",
-      "title": "the Milky Way",
-      "when": "2026-12-18T21:53:00",
-      "checked": true
-    },
-    {
-      "id": "6b249970dd9735f2daf462fe",
-      "lang": "en",
-      "topic": "the-bermuda-triangle",
-      "title": "the Bermuda Triangle",
-      "when": "2026-12-19T01:58:00",
-      "checked": true
-    },
     {
       "id": "6b26390534beeab7721a9d8f",
       "lang": "en",
@@ -420,21 +399,45 @@
       "lang": "en",
       "topic": "television",
       "title": "television",
-      "when": "2026-12-27T17:17:00"
+      "when": "2026-12-27T17:17:00",
+      "checked": true
     },
     {
       "id": "6b3075f199cb43c746905037",
       "lang": "en",
       "topic": "the-maya",
       "title": "the Maya",
-      "when": "2026-12-27T21:36:00"
+      "when": "2026-12-27T21:36:00",
+      "checked": true
     },
     {
       "id": "6b3076f7459d16acb72486fe",
       "lang": "en",
       "topic": "the-gulf-stream",
       "title": "the Gulf Stream",
-      "when": "2026-12-28T01:53:00"
+      "when": "2026-12-28T01:53:00",
+      "checked": true
+    },
+    {
+      "id": "6b31c69261dce8d0fbc82818",
+      "lang": "en",
+      "topic": "flamingos",
+      "title": "flamingos",
+      "when": "2026-12-28T17:26:00"
+    },
+    {
+      "id": "6b31c7e7383553de78da64a8",
+      "lang": "en",
+      "topic": "the-stomach",
+      "title": "the stomach",
+      "when": "2026-12-28T21:05:00"
+    },
+    {
+      "id": "6b31c918f8ab69ba88e5253b",
+      "lang": "en",
+      "topic": "meteorites",
+      "title": "meteorites",
+      "when": "2026-12-29T01:36:00"
     }
   ]
 }
