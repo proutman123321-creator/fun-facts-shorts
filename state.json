@@ -174,13 +174,13 @@
     "meteorites",
     "potatoes",
     "carnivorous-plants",
-    "the-incas"
+    "the-incas",
+    "the-grand-canyon",
+    "gold",
+    "platypuses"
   ],
   "slots": {
     "en": {
-      "2026-12-22 17:00": "crocodiles",
-      "2026-12-22 21:30": "dubai",
-      "2026-12-22 02:00": "colors",
       "2026-12-23 17:00": "ocean-currents",
       "2026-12-23 21:30": "the-aztecs",
       "2026-12-23 02:00": "venus-flytraps",
@@ -201,34 +201,13 @@
       "2026-12-28 02:00": "meteorites",
       "2026-12-29 17:00": "potatoes",
       "2026-12-29 21:30": "carnivorous-plants",
-      "2026-12-29 02:00": "the-incas"
+      "2026-12-29 02:00": "the-incas",
+      "2026-12-30 17:00": "the-grand-canyon",
+      "2026-12-30 21:30": "gold",
+      "2026-12-30 02:00": "platypuses"
     }
   },
   "posts": [
-    {
-      "id": "6b278c94b0058264e03025c0",
-      "lang": "en",
-      "topic": "snakes",
-      "title": "snakes",
-      "when": "2026-12-20T17:04:00",
-      "checked": true
-    },
-    {
-      "id": "6b278e15348d2ef7aaddb8e3",
-      "lang": "en",
-      "topic": "napoleon",
-      "title": "Napoleon",
-      "when": "2026-12-20T21:20:00",
-      "checked": true
-    },
-    {
-      "id": "6b278fe65da138ae7d8387bd",
-      "lang": "en",
-      "topic": "deja-vu",
-      "title": "deja vu",
-      "when": "2026-12-21T02:20:00",
-      "checked": true
-    },
     {
       "id": "6b288bbf09ebafa25e0a20f3",
       "lang": "en",
@@ -426,21 +405,45 @@
       "lang": "en",
       "topic": "potatoes",
       "title": "potatoes",
-      "when": "2026-12-29T17:31:00"
+      "when": "2026-12-29T17:31:00",
+      "checked": true
     },
     {
       "id": "6b331a17862634037916bb21",
       "lang": "en",
       "topic": "carnivorous-plants",
       "title": "carnivorous plants",
-      "when": "2026-12-29T21:45:00"
+      "when": "2026-12-29T21:45:00",
+      "checked": true
     },
     {
       "id": "6b331bb09a7e5321d2045316",
       "lang": "en",
       "topic": "the-incas",
       "title": "the Incas",
-      "when": "2026-12-30T02:19:00"
+      "when": "2026-12-30T02:19:00",
+      "checked": true
+    },
+    {
+      "id": "6b346989d659bf942966594a",
+      "lang": "en",
+      "topic": "the-grand-canyon",
+      "title": "the Grand Canyon",
+      "when": "2026-12-30T17:04:00"
+    },
+    {
+      "id": "6b346ac40cd194bd9d49b386",
+      "lang": "en",
+      "topic": "gold",
+      "title": "gold",
+      "when": "2026-12-30T21:05:00"
+    },
+    {
+      "id": "6b346c16a862149b11e8489f",
+      "lang": "en",
+      "topic": "platypuses",
+      "title": "platypuses",
+      "when": "2026-12-31T02:12:00"
     }
   ]
 }
