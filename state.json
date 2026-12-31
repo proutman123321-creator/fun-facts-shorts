@@ -177,13 +177,13 @@
     "the-incas",
     "the-grand-canyon",
     "gold",
-    "platypuses"
+    "platypuses",
+    "radio",
+    "the-liver",
+    "pandas"
   ],
   "slots": {
     "en": {
-      "2026-12-23 17:00": "ocean-currents",
-      "2026-12-23 21:30": "the-aztecs",
-      "2026-12-23 02:00": "venus-flytraps",
       "2026-12-24 17:00": "frogs",
       "2026-12-24 21:30": "tomatoes",
       "2026-12-24 02:00": "the-tongue",
@@ -204,34 +204,13 @@
       "2026-12-29 02:00": "the-incas",
       "2026-12-30 17:00": "the-grand-canyon",
       "2026-12-30 21:30": "gold",
-      "2026-12-30 02:00": "platypuses"
+      "2026-12-30 02:00": "platypuses",
+      "2026-12-31 17:00": "radio",
+      "2026-12-31 21:30": "the-liver",
+      "2026-12-31 02:00": "pandas"
     }
   },
   "posts": [
-    {
-      "id": "6b288bbf09ebafa25e0a20f3",
-      "lang": "en",
-      "topic": "the-nose",
-      "title": "the nose",
-      "when": "2026-12-21T16:48:00",
-      "checked": true
-    },
-    {
-      "id": "6b288cde58912b1ad28f3071",
-      "lang": "en",
-      "topic": "comets",
-      "title": "comets",
-      "when": "2026-12-21T21:48:00",
-      "checked": true
-    },
-    {
-      "id": "6b288df6027a2078b297da7a",
-      "lang": "en",
-      "topic": "video-games",
-      "title": "video games",
-      "when": "2026-12-22T02:10:00",
-      "checked": true
-    },
     {
       "id": "6b29dd6615d4690063faa4e7",
       "lang": "en",
@@ -429,21 +408,45 @@
       "lang": "en",
       "topic": "the-grand-canyon",
       "title": "the Grand Canyon",
-      "when": "2026-12-30T17:04:00"
+      "when": "2026-12-30T17:04:00",
+      "checked": true
     },
     {
       "id": "6b346ac40cd194bd9d49b386",
       "lang": "en",
       "topic": "gold",
       "title": "gold",
-      "when": "2026-12-30T21:05:00"
+      "when": "2026-12-30T21:05:00",
+      "checked": true
     },
     {
       "id": "6b346c16a862149b11e8489f",
       "lang": "en",
       "topic": "platypuses",
       "title": "platypuses",
-      "when": "2026-12-31T02:12:00"
+      "when": "2026-12-31T02:12:00",
+      "checked": true
+    },
+    {
+      "id": "6b35ba9735f5f4b5df2e6a0b",
+      "lang": "en",
+      "topic": "radio",
+      "title": "radio",
+      "when": "2026-12-31T17:33:00"
+    },
+    {
+      "id": "6b35bb7eddd07e24d2fc3b75",
+      "lang": "en",
+      "topic": "the-liver",
+      "title": "the liver",
+      "when": "2026-12-31T21:47:00"
+    },
+    {
+      "id": "6b35bc6889719455619a08ce",
+      "lang": "en",
+      "topic": "pandas",
+      "title": "pandas",
+      "when": "2027-01-01T01:27:00"
     }
   ]
 }
