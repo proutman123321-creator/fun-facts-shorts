@@ -180,13 +180,13 @@
     "platypuses",
     "radio",
     "the-liver",
-    "pandas"
+    "pandas",
+    "shooting-stars",
+    "nightmares",
+    "hydrothermal-vents"
   ],
   "slots": {
     "en": {
-      "2026-12-24 17:00": "frogs",
-      "2026-12-24 21:30": "tomatoes",
-      "2026-12-24 02:00": "the-tongue",
       "2026-12-25 17:00": "asteroids",
       "2026-12-25 21:30": "axolotls",
       "2026-12-25 02:00": "the-burj-khalifa",
@@ -207,34 +207,13 @@
       "2026-12-30 02:00": "platypuses",
       "2026-12-31 17:00": "radio",
       "2026-12-31 21:30": "the-liver",
-      "2026-12-31 02:00": "pandas"
+      "2026-12-31 02:00": "pandas",
+      "2027-01-01 17:00": "shooting-stars",
+      "2027-01-01 21:30": "nightmares",
+      "2027-01-01 02:00": "hydrothermal-vents"
     }
   },
   "posts": [
-    {
-      "id": "6b29dd6615d4690063faa4e7",
-      "lang": "en",
-      "topic": "crocodiles",
-      "title": "crocodiles",
-      "when": "2026-12-22T16:26:00",
-      "checked": true
-    },
-    {
-      "id": "6b29de7b15d4690063faa805",
-      "lang": "en",
-      "topic": "dubai",
-      "title": "Dubai",
-      "when": "2026-12-22T22:03:00",
-      "checked": true
-    },
-    {
-      "id": "6b29df8f15d4690063faab69",
-      "lang": "en",
-      "topic": "colors",
-      "title": "colors",
-      "when": "2026-12-23T02:02:00",
-      "checked": true
-    },
     {
       "id": "6b2b2efba7cd0756fd1a669c",
       "lang": "en",
@@ -432,21 +411,45 @@
       "lang": "en",
       "topic": "radio",
       "title": "radio",
-      "when": "2026-12-31T17:33:00"
+      "when": "2026-12-31T17:33:00",
+      "checked": true
     },
     {
       "id": "6b35bb7eddd07e24d2fc3b75",
       "lang": "en",
       "topic": "the-liver",
       "title": "the liver",
-      "when": "2026-12-31T21:47:00"
+      "when": "2026-12-31T21:47:00",
+      "checked": true
     },
     {
       "id": "6b35bc6889719455619a08ce",
       "lang": "en",
       "topic": "pandas",
       "title": "pandas",
-      "when": "2027-01-01T01:27:00"
+      "when": "2027-01-01T01:27:00",
+      "checked": true
+    },
+    {
+      "id": "6b370c524af8f926d7e184d8",
+      "lang": "en",
+      "topic": "shooting-stars",
+      "title": "shooting stars",
+      "when": "2027-01-01T16:52:00"
+    },
+    {
+      "id": "6b370d691fca486b45e2848b",
+      "lang": "en",
+      "topic": "nightmares",
+      "title": "nightmares",
+      "when": "2027-01-01T21:24:00"
+    },
+    {
+      "id": "6b370e974f2d69e628e57fbd",
+      "lang": "en",
+      "topic": "hydrothermal-vents",
+      "title": "hydrothermal vents",
+      "when": "2027-01-02T01:27:00"
     }
   ]
 }
