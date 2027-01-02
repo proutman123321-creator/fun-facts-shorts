@@ -183,13 +183,13 @@
     "pandas",
     "shooting-stars",
     "nightmares",
-    "hydrothermal-vents"
+    "hydrothermal-vents",
+    "machu-picchu",
+    "the-hottest-places-on-earth",
+    "sign-language"
   ],
   "slots": {
     "en": {
-      "2026-12-25 17:00": "asteroids",
-      "2026-12-25 21:30": "axolotls",
-      "2026-12-25 02:00": "the-burj-khalifa",
       "2026-12-26 17:00": "atoms",
       "2026-12-26 21:30": "the-oldest-animals",
       "2026-12-26 02:00": "the-longest-words",
@@ -210,34 +210,13 @@
       "2026-12-31 02:00": "pandas",
       "2027-01-01 17:00": "shooting-stars",
       "2027-01-01 21:30": "nightmares",
-      "2027-01-01 02:00": "hydrothermal-vents"
+      "2027-01-01 02:00": "hydrothermal-vents",
+      "2027-01-02 17:00": "machu-picchu",
+      "2027-01-02 21:30": "the-hottest-places-on-earth",
+      "2027-01-02 02:00": "sign-language"
     }
   },
   "posts": [
-    {
-      "id": "6b2b2efba7cd0756fd1a669c",
-      "lang": "en",
-      "topic": "ocean-currents",
-      "title": "ocean currents",
-      "when": "2026-12-23T17:09:00",
-      "checked": true
-    },
-    {
-      "id": "6b2b3008a01eea215f6e3333",
-      "lang": "en",
-      "topic": "the-aztecs",
-      "title": "the Aztecs",
-      "when": "2026-12-23T21:31:00",
-      "checked": true
-    },
-    {
-      "id": "6b2b311252c9775dfc1e03f6",
-      "lang": "en",
-      "topic": "venus-flytraps",
-      "title": "Venus flytraps",
-      "when": "2026-12-24T02:05:00",
-      "checked": true
-    },
     {
       "id": "6b2c807553805161dc812bf0",
       "lang": "en",
@@ -435,21 +414,45 @@
       "lang": "en",
       "topic": "shooting-stars",
       "title": "shooting stars",
-      "when": "2027-01-01T16:52:00"
+      "when": "2027-01-01T16:52:00",
+      "checked": true
     },
     {
       "id": "6b370d691fca486b45e2848b",
       "lang": "en",
       "topic": "nightmares",
       "title": "nightmares",
-      "when": "2027-01-01T21:24:00"
+      "when": "2027-01-01T21:24:00",
+      "checked": true
     },
     {
       "id": "6b370e974f2d69e628e57fbd",
       "lang": "en",
       "topic": "hydrothermal-vents",
       "title": "hydrothermal vents",
-      "when": "2027-01-02T01:27:00"
+      "when": "2027-01-02T01:27:00",
+      "checked": true
+    },
+    {
+      "id": "6b385dbc5ba4f1ac1646e2a7",
+      "lang": "en",
+      "topic": "machu-picchu",
+      "title": "Machu Picchu",
+      "when": "2027-01-02T16:50:00"
+    },
+    {
+      "id": "6b385ecedcc15420a5157805",
+      "lang": "en",
+      "topic": "the-hottest-places-on-earth",
+      "title": "the hottest places on Earth",
+      "when": "2027-01-02T21:58:00"
+    },
+    {
+      "id": "6b385fe6736991566e2160e1",
+      "lang": "en",
+      "topic": "sign-language",
+      "title": "sign language",
+      "when": "2027-01-03T01:35:00"
     }
   ]
 }
